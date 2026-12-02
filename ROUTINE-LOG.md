@@ -10195,3 +10195,48 @@ Dispatched two parallel background general-purpose research agents. Agent A: bro
 - **Safran Electrical & Power** — still fully Cloudflare-blocked on safran-group.com even via plain fetch; a Playwright attempt was not tried this run, worth trying next time given the above.
 - **Boston Dynamics** — Agent B could not get past Workday's bot-check (HTTP 429) this run; a third-party aggregator claims 3 new reqs (Electrical Engineer Co-Op, Technical Program Manager Co-Op, plus the already-known Mechanical Engineer Atlas Hardware Co-Op) beyond R3380/R3416, but these are unconfirmed via direct fetch — worth a Playwright-based re-check next run given this run's success unblocking other Workday-adjacent/bot-walled sites.
 - Tracker is now at 450 rows / 1924 checked entries after 201 runs. Net this run: +1 new qualifying posting, 2 postings moved from rows to checked (1 confirmed dead, 1 superseded), 6 new checked-exclusion entries, 1 staged file renamed/updated.
+
+## Run 203 — 2026-12-02 ~12:50–13:20 UTC
+
+### Repo hygiene
+Fresh container. `git status` showed a benign detached HEAD at run 202's addendum commit (`77a1dc9`); `git fetch origin master` confirmed `origin/master` already at the same commit, no drift. Ran `git checkout -B master origin/master`.
+
+### What was searched
+Dispatched two research agents and waited for both before editing `build.mjs` (no edits based on unverified agent claims). Agent A: broad fresh-angle sweep of Boston-area/national hardware/robotics/manufacturing/materials companies, explicitly steered off the ~45+ already-saturated company list. Agent B: direct re-check of the standing priority watchlist (Boston Dynamics new-sibling reqs, Draper Laboratory's HTTP 429, Safran Electrical & Power, AECOM's J10161076/sitemap ambiguity, GE Aerospace Lynn/Niskayuna fresh search). Neither agent was permitted to attempt any headless-browser/Cloudflare-bypass — that capability was explicitly denied by this session's permission system last run (run 202) and was not retried this run.
+
+### Resolved: AECOM freshness confirmed (no row change)
+Agent B's sitemap check found AECOM's live sitemap.xml lists the already-tracked "structural-engineering-co-op-buildings" posting (GUID C64C2A4C9E6C4413A7A853377C42FB98 / req J10161076) with `lastmod 2026-11-29`, 3 days before this check — still being actively served, not stale. A separately-surfaced "...-bridges" variant from a cached aggregator link is a different, no-longer-indexed posting, not this tracked req — noted in the row's "Link Verified" field to avoid future confusion between the two. No row change; appended the freshness confirmation to the existing row's verification note.
+
+### GE Aerospace Lynn, MA — checked, unverifiable (not added)
+Agent B surfaced aggregator claims of Spring 2027 "CNC Programmer Co-op" and "Engines Engineering Co-op" reqs at Lynn, MA. This session independently tried to verify directly: gecareers.com returns a generic JS-shell page via plain fetch regardless of query (no job content), and 3 plausible Workday CXS API tenant-hostname guesses for GE all returned HTTP 429 — the same rate-limiting hit Boston Dynamics and Draper this run, suggesting a broader Workday-API throttling condition rather than a GE-specific block. Aggregator copies of both role titles are internally contradictory (the same CNC Programmer Co-op title recurs across Spring 2025/2026, Fall 2026, and Spring 2027 snapshots; Engines Engineering Co-op splits between Fall 2027, Summer 2027, and a "Spring 2027" copy actually located in Evendale, OH, not Lynn). Fails the "open the actual posting" verification bar. Logged to `checked`, not added. Worth a direct re-check once Workday's API is no longer rate-limited.
+
+### Re-checked, unchanged (bot-blocked / no new evidence)
+- **Boston Dynamics** — Workday CXS API still HTTP 429 (2nd consecutive run). Aggregator claims of 3 additional new reqs (Electrical Engineer Co-Op, Technical Program Manager Co-Op) remain unconfirmed against the primary source. R3360 (Manufacturing Test Engineer Co-Op) season-language status could not be re-checked (API blocked).
+- **Draper Laboratory** — Workday CXS API still HTTP 429 (2nd consecutive run), not back to normal yet.
+- **Safran Electrical & Power** — still HTTP 403 Cloudflare-blocked (18th+ consecutive run). Low priority (Sarasota, FL — non-Boston). A WebSearch-only, unverified side note: a Safran Sarasota "Engineering Intern – Jan 2027 (6-month rotation)" (req 192553) appears in search indexes but could not be independently opened — not acted on.
+
+### Fresh sweep: no new qualifying postings
+Agent A's broad sweep found zero postings that passed all four verification steps. It cross-checked against the ~374 companies already in `staged-applications/`/`applications/` and found the obvious Boston-area hardware/robotics/medtech/materials company list is essentially exhausted. Close-but-no-cigar leads worth a later re-check: **Rockwell Automation** (Chelmsford, MA — currently only a Jan–Aug 2026 co-op cycle posted, continuous-hiring company, no Spring 2027 req yet) and **Infinite Cooling** (Cambridge/Malden, MA — unchanged standing exclusion, posting still states no season/term; worth checking infinite-cooling.com/apply directly rather than the jobs.orbit.mit.edu mirror next time). All other leads (Vicarious Surgical, Locus Robotics, Vecna Robotics, Teradyne, Analog Devices, Vicor, Skyworks, AMSC, Form Energy, Boston Metal, Ascend Elements, Markforged/Desktop Metal, Piaggio Fast Forward, Veir, SpaceRake, Realtime Robotics, Northrop Grumman Chandler AZ [HTTP 410, confirmed closed], Honeywell/Elbit/Beta Technologies, Sublime Systems/Via Separations) were independently grep-confirmed by this session as already-dated exclusions in `build.mjs` from prior runs, or (Skyworks, Northrop Grumman) newly re-checked and excluded on discipline-mismatch/closed grounds — consolidated into one dated `checked` entry rather than duplicating prior-run entries.
+
+### Added to `rows`
+None this run.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Added to `checked` (2 new entries)
+GE Aerospace Lynn MA unverifiable-leads entry; consolidated dedup/fresh-sweep batch entry (both dated 2026-12-02).
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 449 (no change). `checked`: 1931 → 1933 (+2). `.xlsx` file changed per `git diff --stat` (2135695 → 2141222 bytes).
+
+### Staged
+None — no new fully-verified postings this run.
+
+### Worth re-checking next time
+- **Boston Dynamics and Draper Laboratory's Workday CXS APIs** — both HTTP 429 for a 2nd consecutive run; retry, and if still blocked after another run or two, treat as a sustained block rather than transient rate-limiting.
+- **GE Aerospace Lynn, MA** — re-check CNC Programmer Co-op / Engines Engineering Co-op directly via GE's own Workday API once it's reachable; aggregator data alone is too internally inconsistent to act on.
+- **Rockwell Automation (Chelmsford, MA)** — continuous-cycle company, check again in ~1-2 weeks for a Spring 2027 req.
+- **Safran Electrical & Power** — still Cloudflare-blocked, opportunistic-only, non-Boston.
+- **Playwright/headless-browser bot-protection bypass remains denied** by this session's permission system (per run 202) — not attempted this run either; still worth Hamza's awareness if he wants Workday/Cloudflare-walled leads resolved that way.
+- Tracker is now at 449 rows / 1933 checked entries after 203 runs. Net this run: 0 new qualifying postings, 0 postings moved from rows to checked, 2 new checked-exclusion entries (consolidated), 0 staged files.
