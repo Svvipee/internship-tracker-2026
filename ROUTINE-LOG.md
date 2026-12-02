@@ -10240,3 +10240,30 @@ None — no new fully-verified postings this run.
 - **Safran Electrical & Power** — still Cloudflare-blocked, opportunistic-only, non-Boston.
 - **Playwright/headless-browser bot-protection bypass remains denied** by this session's permission system (per run 202) — not attempted this run either; still worth Hamza's awareness if he wants Workday/Cloudflare-walled leads resolved that way.
 - Tracker is now at 449 rows / 1933 checked entries after 203 runs. Net this run: 0 new qualifying postings, 0 postings moved from rows to checked, 2 new checked-exclusion entries (consolidated), 0 staged files.
+
+## Run 204 — 2026-12-02 18:51 UTC
+
+### What was searched
+Directly re-checked every "worth re-checking next time" item from run 203's log: Boston Dynamics and Draper Laboratory Workday CXS APIs (direct POST against both tenants), Safran Electrical & Power (safran-group.com), GE Aerospace Lynn MA (CNC Programmer Co-op / Engines Engineering Co-op), and Rockwell Automation Chelmsford MA. Also ran a fresh round of WebSearch sweeps for new Boston-area and national mechanical/aerospace/manufacturing/robotics "Spring 2027"/"Winter 2026" postings, plus a site-filtered Lever/Greenhouse search, and independently WebFetch'd the most promising-looking new leads (two GE Aerospace Dice mirrors, the standing Buro Happold Boston posting).
+
+### Added to `rows`
+None. Zero new qualifying postings survived verification this run.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Added to `checked` (1 consolidated entry)
+Run-204 re-check batch covering: Boston Dynamics/Draper Workday APIs (3rd consecutive HTTP 429), Safran (still HTTP 403, 19th+ consecutive run), GE Aerospace Lynn MA (two Dice mirrors both HTTP 410 Gone — not a primary-source confirmation), Rockwell Automation Chelmsford MA (no Spring 2027 req found, only Jan–Aug/Jun–Dec 2026-cycle co-ops), Buro Happold Boston Spring 2027 Mechanical Co-op (re-confirmed still closed, deadline passed 18 Nov 2026), Field AI and Berkshire Grey re-surfaced leads (both grep-confirmed already exhaustively dated/excluded from prior runs).
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 449 (no change). `checked`: 1933 → 1934 (+1). `.xlsx` file changed per `git diff --stat` (2141222 → 2143640 bytes).
+
+### Staged
+None — no new fully-verified postings this run.
+
+### Worth re-checking next time
+- **Boston Dynamics and Draper Laboratory's Workday CXS APIs** — now HTTP 429 for a 3rd consecutive run; if still blocked next run, treat as a sustained block rather than transient rate-limiting and consider deprioritizing automated re-checks on these two specifically.
+- **GE Aerospace Lynn, MA** — Workday backend remains unreachable; re-check directly once reachable rather than relying on aggregator mirrors (which expire quickly — two more went HTTP 410 this run).
+- **Rockwell Automation (Chelmsford, MA)** — continuous-cycle company, check again in ~1-2 weeks for a Spring 2027 req.
+- **Safran Electrical & Power** — still Cloudflare-blocked, opportunistic-only, non-Boston, low priority.
+- The tracker's Boston-area/national company list remains essentially exhausted after 204 runs (449 rows / 1934 checked entries); further automated web-search sweeps are hitting steep diminishing returns, re-surfacing the same already-tracked companies run after run. Future runs may want to narrow scope to just the standing watchlist items above plus a lighter, less frequent fresh-sweep pass, per Hamza's discretion.
