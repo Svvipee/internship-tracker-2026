@@ -10140,6 +10140,26 @@ Deleted 2 now-stale files: `staged-applications/commonwealth-fusion-systems-indu
 - **Draper Laboratory** — CXS API returned HTTP 429 for the first time this run; retry next run, may be transient rate-limiting rather than a new permanent block.
 - Tracker is now at 448 rows / 1926 checked entries after 202 runs. Net this run: 0 new qualifying postings, 2 postings moved from rows to checked (confirmed dead), 1 new checked-exclusion entry (consolidated), 2 stale staged files deleted.
 
+### Addendum (~07:30 UTC) — background fresh-sweep agent's results processed
+The background fresh-sweep agent (Agent B, dispatched at the start of this run — see above) returned after the first commit was made. Its findings were independently re-verified by this session (direct WebFetch/curl against primary sources, not taken on the agent's word) before any edit:
+
+**Added to `rows` (2 new postings):**
+- **Paragonix Technologies (a Getinge company) — "R&D Engineering Co-Op" (Waltham, MA).** New company. Posting states verbatim "This co-op is for January 2027 - June 2027." $30/hr. Independently fetched directly (Wellfound-hosted, Paragonix's own paid recruiting listing, not a scraped aggregator mirror) — Apply Now button present, posted ~1 month ago, no closed notice. Could not locate this exact posting on Getinge's own careers.getinge.com. Staged.
+- **Hermeus — "Manufacturing Engineering Intern - Spring/Summer 2027" (Atlanta, GA).** New company (hypersonic aircraft startup), not Boston-area. Independently fetched directly via Hermeus's own Lever board — Spring is an explicitly-named option ("Spring: Around 16 weeks (January - April)") alongside Summer, same dual-term precedent as Tesla/Varda/CFS. ITAR-restricted (US persons only). Staged. A sibling LA posting at the same company ("Mechanical Engineering Intern - Fall 2027") was checked and excluded — wrong season despite reused Spring/Summer boilerplate language.
+
+**Moved from `rows` to `checked` (1 posting):**
+- **Applied Materials — "2027 Spring Mechanical Engineer Co-op" (Gloucester, MA), req R2628290.** The agent flagged this as now-404; independently re-confirmed via direct curl (HTTP 404, "Job Not Found"). Moved to `checked`.
+
+**Added to `checked` (3 new entries, plus the Applied Materials move above):**
+- Hermeus LA Fall-2027-titled sibling (wrong season).
+- Lila Sciences (Cambridge, MA) "Co-Op, Robot Perception & State Estimation" — robotics/controls discipline fits, Cambridge location fits, but independently re-fetched and confirmed the posting states only "Available for the full spring co-op term" with no year anywhere in the body — fails the explicit-season bar. Worth a re-check if a dated version surfaces.
+- CPI Electron Device Business (Beverly, MA) Mechanical Engineering Co-Op — plausible discipline fit but no primary-source (cpii.com) posting could be located or fetched (429 on attempt); only third-party mirrors exist, with an internal date contradiction ("January 2027 - June 2026"). Fails the verification bar; not added.
+- A consolidated dedup entry for the rest of the agent's leads (Saab, SpaceRake, Buro Happold, VEIR, Reframe Systems, Infinite Cooling, Werfen, Field AI, Storion Energy, Specter Aerospace, Sonos, CMC Development/Moderna) — all independently grep-confirmed already tracked/already excluded in `build.mjs` from prior runs; the one update was Buro Happold's two Boston Spring 2027 co-ops, now independently re-confirmed via direct curl as having a passed application deadline (previously unresolved/unconfirmed primary-source status).
+
+**Spreadsheet regenerated again:** `node build.mjs` → `done`. `rows`: 448 → 449 (+2 new, −1 confirmed-dead). `checked`: 1926 → 1931 (+5). Staged 2 new application drafts (Paragonix, Hermeus Atlanta).
+
+**Updated run totals: tracker is now at 449 rows / 1931 checked entries after 202 runs.** This addendum's net: +2 new qualifying postings, 1 posting moved from rows to checked (confirmed dead), 4 new checked-exclusion entries, 2 staged files added.
+
 ## Run 201 — 2026-12-02 ~00:40–01:10 UTC
 
 ### Repo hygiene
