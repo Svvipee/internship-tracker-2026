@@ -1,6 +1,6 @@
-# Commonwealth Fusion Systems — Intern, Electrical/Electromechanical Engineer, Spring 2027
+# Commonwealth Fusion Systems — Intern, Electrical Engineer, Spring 2027
 
-- **Posting URL:** https://jobs.lever.co/cfsenergy/5ed9b326-1824-4efb-bc9a-dc4a813ebcb7
+- **Posting URL:** https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747
 - **Location:** Devens, MA (on-site) — ~31 mi from Boston
 - **Term:** "Spring 2027" stated in the title. 17–26 week internship.
 - **Pay:** Not stated on the posting.
@@ -20,4 +20,4 @@
 - [ ] Confirm graduation date / expected availability window
 - [ ] Confirm work authorization status
 
-**Status:** Staged only — not submitted. New req for the tracker; confirmed open/live via direct fetch of CFS's own Lever board, 2026-11-01 (run 124).
+**Status:** Staged only — not submitted. Updated run 201 (2026-12-02): the previously-tracked req (5ed9b326) fell out of CFS's live indexed postings API; this near-identical replacement req (7d1080e7) is the one currently appearing in the live API. Confirmed open/live via direct fetch of CFS's own Lever API, 2026-12-02 (run 201).
