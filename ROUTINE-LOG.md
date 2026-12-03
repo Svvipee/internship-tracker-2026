@@ -10267,3 +10267,41 @@ None — no new fully-verified postings this run.
 - **Rockwell Automation (Chelmsford, MA)** — continuous-cycle company, check again in ~1-2 weeks for a Spring 2027 req.
 - **Safran Electrical & Power** — still Cloudflare-blocked, opportunistic-only, non-Boston, low priority.
 - The tracker's Boston-area/national company list remains essentially exhausted after 204 runs (449 rows / 1934 checked entries); further automated web-search sweeps are hitting steep diminishing returns, re-surfacing the same already-tracked companies run after run. Future runs may want to narrow scope to just the standing watchlist items above plus a lighter, less frequent fresh-sweep pass, per Hamza's discretion.
+
+## Run 205 — 2026-12-03 ~00:49–01:05 UTC
+
+### Repo hygiene
+Fresh container. `git status` showed benign detached HEAD at run 204's commit (`a769ad5`); `git fetch origin master` confirmed `origin/master` already at the same commit, no drift. Ran `git checkout -B master origin/master`.
+
+### What was searched
+Dispatched two parallel background general-purpose research agents. Agent A: direct re-check of the standing watchlist (Boston Dynamics and Draper Laboratory Workday CXS APIs, GE Aerospace Lynn MA, Rockwell Automation Chelmsford MA, Safran Electrical & Power req 192553). Agent B: fresh sweep for new-to-tracker Boston-area/national companies, explicitly steered off the saturated ~50+ company list, using varied phrasing and a recent-hardware-funding lead-gen angle.
+
+### Process note — caught a near-duplicate before committing
+Agent B reported 3 Rendezvous Robotics reqs (Golden, CO — Mechanical Engineering Intern, GNC Intern, Manufacturing and Test Engineering Intern) as genuinely new finds, and this session initially fetched/confirmed them live and **drafted them into `rows` and `staged-applications/` as new**. Before finalizing, a second grep pass against `build.mjs` turned up all 3 already tracked since an earlier run (`rendezvousrobotics` job IDs 4329123009, 4332465009, 4332082009 — exact same reqs, already in `rows`), caused by the first grep's terminal output having been silently truncated mid-file (a 50KB "output too large" preview that omitted the exact lines where the existing entries lived) rather than genuinely empty. **Corrected before committing:** removed the 2 duplicate `rows` entries and the 1 incorrect `checked` entry this introduced, and restored the 2 `staged-applications/` files (which already existed from an earlier run) to their original content — no net change to `rows` from this thread, just an independent re-confirmation that the 3 existing reqs are still live. Logging this in detail because it's exactly the kind of mistake the "grep before editing" discipline in these logs exists to catch, and this time it required a second pass to actually catch it — worth future runs double-checking that a `grep` returned literally nothing, not just a truncated-looking result, before trusting a "not already tracked" conclusion.
+
+### Added to `rows`
+None this run (see process note above — the only candidate from either agent that looked new turned out to already be tracked).
+
+### Added to `checked` (4 new entries)
+- Run-205 watchlist re-check batch: Boston Dynamics/Draper Workday APIs now HTTP 429 for a **4th consecutive run** — recommending (per run 204's own suggested threshold) deprioritizing automated re-checks of these two to every 2-3 runs rather than every run. GE Aerospace Lynn MA still unverifiable against a primary source. Rockwell Automation Chelmsford MA still has no Spring 2027 req. Safran req 192553 still HTTP 403-blocked on safran-group.com; title is search-indexed on Safran's own domain but the body still can't be opened to confirm season wording — not added, consistent with run 203's prior decision on this exact req. Also independently re-confirmed the 3 already-tracked Rendezvous Robotics reqs are still live (see process note above).
+- **Formlabs — "Industrial Design Intern (Winter/Spring 2027)"** (Greenhouse job 8172232, Somerville MA) — new-to-tracker req, independently fetched directly, HTTP 200, season confirmed verbatim, $1,350–$1,675/wk. Not added — this is an Industrial Design role (team, preferred major, and duties are all design-focused), not an engineering discipline in Hamza's target list. Flagged as a borderline judgment call rather than silently dropped, since the posting does say "related design or engineering degrees considered."
+- **Boston Engineering Corporation — "Co-op: Mechanical Engineering (PDG)"** (Waltham, MA, SmartRecruiters) — independently fetched directly, live posting, but states no season/term/date anywhere in the body — fails the explicit-season bar. (Company was previously swept in a 2026-09-21 consolidated batch with no postings found at all; this run found a live posting that still doesn't clear the bar.)
+- Consolidated dedup/no-find entry: VulcanForms, Sea Machines Robotics, Tagup, Alloy Enterprises, Teradar, and System Technology Research (STR) — all checked, none have a currently qualifying Winter 2026/Spring 2027 posting.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 449 (unchanged — see process note). `checked`: 1934 → 1938 (+4). `.xlsx` file changed per `git diff --stat` (2143640 → 2148831 bytes). Verified the RESUME/COVER LETTER/QUESTIONS hyperlink-preservation logic still works correctly post-regeneration (139 hyperlinked RESUME cells present after this run's regeneration).
+
+### Staged
+None this run (the only candidates were already-staged, pre-existing files — restored to original content, not overwritten).
+
+### Worth re-checking next time
+- **Boston Dynamics and Draper Laboratory's Workday CXS APIs** — now HTTP 429 for a 4th consecutive run. Treat as a sustained block; consider checking only every 2-3 runs going forward rather than every run, per run 204's own suggestion.
+- **GE Aerospace Lynn, MA** — still unreachable on primary source; a Simplify.jobs mirror (dated Oct 14 2026) claims Spring 2027 wording for "CNC Programmer Co-op" but could not be opened directly — worth trying to open that specific mirror next run if GE's own site remains blocked.
+- **Rockwell Automation (Chelmsford, MA)** — continuous-cycle company, check again in ~1-2 weeks for a Spring 2027 req.
+- **Safran Electrical & Power req 192553** — still Cloudflare-blocked; opportunistic-only, non-Boston, low priority.
+- **Formlabs Industrial Design Intern (8172232)** — borderline discipline exclusion; worth Hamza confirming whether design-adjacent hardware roles should be in scope going forward.
+- **Methodology note for future runs**: when a `grep` check against `build.mjs` for a candidate company/req returns an "output too large" truncated preview, don't treat an apparently-empty visible result as confirmation of "not found" — either grep with `-c` (count) first, or check the saved full-output file, before concluding something is new.
+- Tracker remains at 449 rows / 1938 checked entries after 205 runs. Net this run: 0 new qualifying postings (one promising lead turned out to be an already-tracked duplicate, caught before committing), 0 postings moved from rows to checked, 4 new checked-exclusion entries, 0 staged files. The Boston-area/national company list remains essentially exhausted; diminishing returns continue as of run 205.
