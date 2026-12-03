@@ -10305,3 +10305,42 @@ None this run (the only candidates were already-staged, pre-existing files — r
 - **Formlabs Industrial Design Intern (8172232)** — borderline discipline exclusion; worth Hamza confirming whether design-adjacent hardware roles should be in scope going forward.
 - **Methodology note for future runs**: when a `grep` check against `build.mjs` for a candidate company/req returns an "output too large" truncated preview, don't treat an apparently-empty visible result as confirmation of "not found" — either grep with `-c` (count) first, or check the saved full-output file, before concluding something is new.
 - Tracker remains at 449 rows / 1938 checked entries after 205 runs. Net this run: 0 new qualifying postings (one promising lead turned out to be an already-tracked duplicate, caught before committing), 0 postings moved from rows to checked, 4 new checked-exclusion entries, 0 staged files. The Boston-area/national company list remains essentially exhausted; diminishing returns continue as of run 205.
+
+## Run 206 — 2026-12-03 ~06:50–07:10 UTC
+
+### Repo hygiene — stale-fetch mistake caught and corrected
+Fresh container, HEAD detached at run 205's commit (`d0e474b`). An initial `git fetch origin master` + `git checkout -B master origin/master` appeared to succeed but was working from a stale cached `origin/master` ref: it reset the local working copy to run 199's state (`a741a60`, 457 rows / 1915 checked) rather than the real, current run-205 state (449 rows / 1938 checked). This went unnoticed through two full research agent dispatches and a round of edits to `build.mjs` (see below). A re-fetch (`git fetch origin master`) returned the correct, newer `origin/master` ref (`d0e474b`), exposing the discrepancy. Corrected by discarding the stale-base edits (`git checkout -- build.mjs <xlsx>`) and re-running `git checkout -B master origin/master` against the freshly-fetched ref, landing on the correct 449/1938 base before redoing any edits. No data was lost — the "missing" runs 200–205 were never actually missing from `origin/master`, only from this run's stale local view of it. Flagging for future runs: after `git checkout -B master origin/master`, sanity-check the landed commit hash/date against what the task description or a quick `git log -1` implies, rather than trusting the command's own "up to date" message, since that message can reflect a stale ref.
+
+### What was searched
+Dispatched two background research agents (the first watchlist-recheck agent was denied by the session's permission classifier on a first attempt that used "bypass"-flavored phrasing around bot-protected sites; re-dispatched with phrasing that explicitly ruled out any bot-protection circumvention, which was approved). Agent A: direct re-check of the standing watchlist — Boston Dynamics and Draper Laboratory careers sites, GE Aerospace Lynn MA, Rockwell Automation Chelmsford MA, Safran Electrical & Power req 192553, and a fresh MIT Lincoln Laboratory sweep. Agent B: broad fresh-sweep for new-to-tracker companies, explicitly steered off the long saturated company list, covering Boston-area hardware/robotics startups, defense/aerospace primes' smaller sites, and several national aerospace/space companies (SpaceX, Blue Origin, Joby, Archer, Firefly, Redwire, Sikorsky/Lockheed, Virgin Galactic).
+
+### Process note — 3 "new finds" were actually re-discoveries
+Agent A reported 2 MIT Lincoln Laboratory postings (Group 07-71 job 1434254300, Group 07-74 job 1451968600) and Agent B reported Rugged Robotics' Mechanical Engineering Intern/Co-op (Greenhouse job 4730900005) as new. This session drafted all 3 into `rows`, then on a grep pass against the (correctly re-synced) current `build.mjs` found all 3 already present: job 1434254300 already in `rows`, job 1451968600 already excluded in `checked` since run 196 (combined Spring/Summer-2027 term), and Rugged Robotics' job 4730900005 already in `rows` since an earlier run. Removed all 3 from the draft before committing — no net new-posting change. Logged as a dated `checked` entry per standing transparency practice.
+
+### Added to `rows`
+None this run.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Added to `checked` (4 new entries)
+- Process note + dedup-confirmed re-discovery batch (the 3 items above).
+- Watchlist re-check batch: Boston Dynamics and Draper Laboratory's prior HTTP 429s have cleared, but both co-op/intern sections are client-side-JS-rendered and could not be confirmed or denied via plain fetch (not a regression — just still unverifiable this way). GE Aerospace Lynn MA — gecareers.com now permanently redirects to geaerospace.com, which routes to a JS-rendered search widget; still unconfirmed. Rockwell Automation — its old job-board host has been retired/redirects to the corporate homepage; secondary sources still show no Spring 2027 Chelmsford req. Safran req 192553 — still HTTP 403, no change.
+- Fresh-sweep exclusion batch: Anduril, Xona Space Systems, Maglev Aero, Toyota Research Institute, Hermeus, L3Harris, Textron/Bell/Howe & Howe, Collins Aerospace/Pratt & Whitney, SpaceX, Blue Origin, Joby Aviation, Archer Aviation, Firefly Aerospace, Redwire, Sikorsky/Lockheed Martin RMS, Virgin Galactic, Persona AI, Revolute Robotics, Neo Cybernetica, Delsys, Lila Sciences — each checked and excluded for wrong season, closed status, discipline mismatch, or no stated term. Full detail in the dated `build.mjs` entry.
+- Unverifiable, flagged for follow-up: Reframe Systems (Billerica, MA — contradictory season text, JS-gated ATS) and Flex/Flextronics (Nashua, NH — strong discipline/season/location fit, but blocked by a 403 and a JS-rendered careers portal). Worth a Playwright-capable re-check next time.
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 449 (no change). `checked`: 1938 → 1942 (+4). `.xlsx` file changed per `git diff --stat` (2148831 → 2156229 bytes).
+
+### Staged
+None — no new fully-verified postings this run.
+
+### Worth re-checking next time
+- **Boston Dynamics and Draper Laboratory** — HTTP 429s have cleared, but both co-op/intern views are now client-side-JS-gated to a plain fetch; worth a headless-browser (Playwright) pass next time this capability is available, rather than continuing to treat them as rate-limited.
+- **GE Aerospace Lynn, MA** — gecareers.com has permanently moved to geaerospace.com; the new careers.geaerospace.com search is JS-rendered. Needs a headless-browser re-check or a direct Workday-style API endpoint, not plain fetch.
+- **Rockwell Automation (Chelmsford, MA)** — its job-board host was retired; no working primary-source URL found this run. Needs a fresh search for wherever its postings moved to.
+- **Safran Electrical & Power req 192553** — still Cloudflare-blocked, opportunistic-only, non-Boston, low priority.
+- **Reframe Systems (Billerica, MA)** and **Flex/Flextronics (Nashua, NH)** — both strong fits, both JS-gated/blocked to plain fetch this run; worth a headless-browser follow-up.
+- **SpaceX** — company-wide Spring 2027 internship/co-op program confirmed to exist; no mechanical-specific req confirmed yet, worth checking again for a mechanical/structures-specific posting.
+- **Repo-hygiene methodology note**: always re-fetch and sanity-check the landed commit against what's expected before trusting "branch is up to date" — a stale ref can silently roll the working copy back many runs' worth of state.
+- Tracker remains at 449 rows / 1942 checked entries after 206 runs. Net this run: 0 new qualifying postings (3 candidate leads from research agents turned out to be existing duplicates, caught before committing), 0 postings moved from rows to checked, 4 new checked-exclusion entries, 0 staged files. The Boston-area/national company list remains essentially exhausted; the main substantive events this run were catching a stale-ref repo-hygiene mistake before it caused data loss, and confirming the recently-cleared-429 Boston Dynamics/Draper sites are now JS-gated rather than rate-limited.
