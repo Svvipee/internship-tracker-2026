@@ -10525,3 +10525,35 @@ None — zero new fully-verified postings this run.
 - **Safran Electrical & Power req 192553** — still Cloudflare-blocked, 25th+ consecutive run, opportunistic-only, non-Boston, low priority. Continue checking only occasionally.
 - **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; worth confirming after that date whether they close on schedule or reopen under a new cycle. This run's Flex fetch hit an HTTP 500 (unrelated to the deadline itself) — worth a cleaner fetch or Playwright render next run.
 - Tracker is now at 449 rows / 1965 checked entries after 211 runs. Net this run: 0 new qualifying postings, 0 postings moved from rows to checked, 4 new checked-exclusion entries, 0 staged files. Both research agents' "new finds" this run were, without exception, already-tracked duplicates or already-excluded items — the strongest clean-sweep run yet for the "essentially exhausted" state flagged since run ~204.
+
+## Run 212 — 2026-12-04 ~18:50–18:59 UTC
+
+### Repo hygiene
+Fresh container. `git status` clean. No stale-ref issue this run.
+
+### What was searched
+Dispatched two parallel background research agents. Agent A: direct re-check of the standing priority watchlist — MIT Lincoln Laboratory's "Tactical Autonomy Co-Op (Spring 2027)" (req 43762/job 1452276600, the title-vs-body season contradiction flagged since run 210), Flex WD226382/WD226387 deadline re-check, and a single opportunistic Safran req 192553 fetch. Agent B: broad fresh sweep for new-to-tracker qualifying postings, explicitly steered off the saturated ~45+ company list and given the full current list by name, covering recently-funded hardware/aerospace/robotics startups and mid-size manufacturing/engineering firms nationally and in the Boston area. This session independently re-verified every claimed finding directly (not trusting either agent's own framing) before any edit, per standing methodology.
+
+### Added to `rows` (2 new postings)
+- **Thea Energy — "Manufacturing Engineering Intern - Spring 2027"** (Kearny, NJ). New company for the tracker — a fusion energy (stellarator) hardware startup. Independently fetched directly on Thea Energy's own Lever board (not an aggregator): title states "Manufacturing Engineering Intern - Spring 2027" verbatim, eligible majors "Mechanical Engineering, Aerospace Engineering, Materials Science, or a related technical field," $21–$25/hr, active "Apply for this job" button, no closed/filled notice. Not Boston-area (~190 mi), but within the US-wide search scope.
+- **Thea Energy — "Test Engineering Intern - Spring 2027"** (Kearny, NJ, same board/company/eligibility). Independently fetched and verified the same way. Closer to a controls/test-engineering fit than core mechanical — logged as the lower-priority sibling of the Manufacturing Engineering Intern role above.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Added to `checked` (2 batch entries)
+- **MIT Lincoln Laboratory / Flex / Safran watchlist re-check batch.** MIT LL's Tactical Autonomy Co-Op — still live, still unchanged/uncorrected self-contradiction (title "Spring 2027," body still literally "seeking summer interns"); kept excluded, same rule as runs 210/211. Flex WD226382/WD226387 — fully blocked this run on every attempted path (HTTP 429 bot-detection/CAPTCHA on direct job URLs and the Workday CXS search API, empty JS shell via plain fetch, HTTP 403 on a TheMuse mirror fallback) — still unverifiable; not critical since the 2026-12-18 deadline hasn't passed and the `rows` entries are unchanged. Safran req 192553 — still HTTP 403 Cloudflare-blocked, 26th+ consecutive run, unchanged, opportunistic-only.
+- **Fresh-sweep exclusion batch (18 new-to-tracker companies).** Entegris (Bedford MA — unverifiable/likely stale, Workday bot-walled, sibling mirror marked Inactive), iRobot (Bedford MA — Workday posting's own metadata says `postingAvailable: false`), Saronic Technologies / Sensata Technologies / Pacific Fusion / Xcimer Energy / Castelion Corporation / True Anomaly (all current mechanical/manufacturing internships found are Summer 2027 or Summer 2026 — wrong season), Figure AI (its historically-"Winter 2026" posting now reads "Mechanical Engineer Intern [Winter 2027]" on the live page — a different season string, excluded per the literal-wording rule, flagging for Hamza's own judgment call), Hadrian (no mechanical/manufacturing internship exists, only software/data cohorts), Apptronik/Elevate Robotics (only a Summer 2026 mechanical intern role), Gecko Robotics (mechanical posting is stale from Oct 2024; current reqs are wrong discipline or Summer 2027), Standard Bots (no internship program at all), Vicor Corporation (Andover MA — no co-op/intern posting for any 2027 term), Layup Parts (Boston-HQ'd but its actual mechanical/manufacturing roles and interns are all in Huntington Beach, CA; no qualifying posting there either), Sea Machines Robotics (Boston — no mechanical co-op/intern exists), Fleet Robotics (Charlestown MA — prior co-ops now closed, zero open postings), Ascent AeroSystems (Wilmington MA UAS maker — no internship/co-op, only experienced-hire full-time roles). None added.
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 451 (+2: both Thea Energy postings). `checked`: 1965 → 1967 (+2 batch entries). `.xlsx` file changed per `git diff --stat` (2187220 → 2194388 bytes).
+
+### Staged
+2 new staged-application drafts created: `staged-applications/thea-energy-manufacturing-engineering-intern-spring2027.md` and `staged-applications/thea-energy-test-engineering-intern-spring2027.md`.
+
+### Worth re-checking next time
+- **MIT Lincoln Laboratory "Tactical Autonomy Co-Op (Spring 2027)" (job 1452276600, req 43762)** — still self-contradictory (title vs. body), still otherwise a strong fit. Keep re-checking in case Lincoln Lab fixes the templating error either direction.
+- **Safran Electrical & Power req 192553** — still Cloudflare-blocked, 26th+ consecutive run, opportunistic-only, non-Boston, low priority. Continue checking only occasionally.
+- **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; still could not be independently reconfirmed this run (bot-detection on every path tried) — worth a cleaner fetch or Playwright render next run, and especially worth confirming after 2026-12-18 whether they close on schedule or reopen under a new cycle.
+- **Figure AI's Greenhouse posting** — now reads "Mechanical Engineer Intern [Winter 2027]" rather than Winter 2026/Spring 2027; excluded per the literal-season rule this run, but worth Hamza's own look in case he considers Winter 2027 within his intended window.
+- Tracker is now at 451 rows / 1967 checked entries after 212 runs. Net this run: 2 new qualifying postings added (Thea Energy, Kearny NJ, non-Boston), 0 postings moved from rows to checked, 2 new checked-exclusion batch entries (covering 18 new-to-tracker companies, all dead ends), 2 staged files.
