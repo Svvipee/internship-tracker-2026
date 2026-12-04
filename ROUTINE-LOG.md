@@ -10459,3 +10459,34 @@ None — no new fully-verified postings this run (net 0 rows added).
 - **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; worth confirming after that date whether they close on schedule or reopen again under a new cycle, consistent with this exact pair's history.
 - Rockwell Automation's standing watchlist item can likely be downgraded now that a full live-board search found no qualifying Mechanical req anywhere in the US — re-check only periodically (~monthly) rather than every run, unless a new signal surfaces.
 - Tracker is now at 450 rows / 1956 checked entries after 209 runs. Net this run: 0 new qualifying postings, 1 posting moved from rows to checked (confirmed taken down), 5 new checked-exclusion entries, 0 staged files. Every lead surfaced by both research agents this run was either an already-tracked duplicate or failed independent re-verification — consistent with the tracker's "essentially exhausted" state flagged repeatedly since run ~204.
+
+## Run 210 — 2026-12-04 ~06:49–07:02 UTC
+
+### Repo hygiene — recovered an unpushed prior commit
+At session start, HEAD was detached one commit ahead of `master`/`origin/master` (run 209's commit, `de5ebca`, was present locally but the local `master` ref pointed one commit behind it). Fast-forwarded `master` to `de5ebca` and confirmed via `git fetch` that origin was actually already at `de5ebca` (the earlier `git rev-parse origin/master` reading was a stale local ref, read before fetching) — no data was actually at risk, but worth noting the detached-HEAD state in case it recurs.
+
+### What was searched
+Two parallel background research agents: Agent A re-checked the standing priority watchlist (Draper req JR003131 by direct req-ID search, GE Aerospace company-wide Spring 2027/Winter 2026 search, MIT Lincoln Laboratory fresh keyword sweep, Rockwell/Safran/Flex per run-209's downgrade guidance). Agent B ran a fresh Boston-area sweep for genuinely new companies, explicitly steered away from the ~40-company saturated list, covering recent hardtech/robotics funding news and direct company job-board checks (Greenhouse, Lever, Ashby, iCIMS). This session independently grep-confirmed every reported "new find" against the real current `build.mjs` before any edit, per standing methodology — this caught two reported "new finds" (Lexington Medical, Draper JR002882) that were actually already-tracked duplicates.
+
+### Moved from `rows` to `checked`
+- **Draper Laboratory — "GNC Systems Engineering Co-Op (Spring 2027)," req JR003131** (Cambridge, MA): a direct req-ID search on Draper's own career site returns "0 JOBS FOUND," and a full "Spring 2027" filter of the live board returns exactly 4 current co-op reqs, none of them JR003131. Confirmed gone from the live board as of today; moved to `checked`.
+
+### Added to `checked` (5 new entries)
+- Draper JR003131 move-out entry (above).
+- GE Aerospace — company-wide "Spring 2027"/"Winter 2026" search via the live career-site search box (the raw Workday CXS API is now Cloudflare-blocked even via Playwright) returns 0 qualifying results; the only "Spring 2027 co-op" hit is a Jacksonville high-school pipeline program, not a qualifying college internship.
+- MIT Lincoln Laboratory — new-to-tracker "Tactical Autonomy Co-Op (Spring 2027) - Group 10-03" (job 1452276600, req 43762, Lexington MA): strong title/pay/discipline fit (Aerospace/Mechanical/Robotics, controls-heavy, standard Technical Co-Op pay rate), but the posting's own body text says "The Tactical Autonomy Group is seeking summer interns" — a direct contradiction with the Spring-2027 title. Fails the explicit-season bar on an internal inconsistency; logged in full detail rather than silently dropped, since the fit is otherwise strong — worth Hamza's own look and a re-check next run.
+- MIT Lincoln Laboratory — "Rapid Prototyping Aero/Mech Co-Op - Group 77" (job 1423005300): re-confirmed unchanged from run 198's original no-season-stated finding.
+- Fresh-sweep dedup-confirmed batch: Lexington Medical's Greenhouse job 5423105008 (Agent B's headline "new find") is byte-for-byte already in `rows`; Electrified Thermal Solutions re-confirmed still lacking season text (unchanged since run 98); ~19 other companies Agent B checked (Shield AI, Storion Energy, Veir, VulcanForms, Reframe Systems, Lila Sciences, Toyota Research Institute, Field AI, Tutor Intelligence, Piaggio Fast Forward, Vicarious Surgical, Markforged, Desktop Metal, Ascend Elements, Boston Materials, Alloy Enterprises, Via Separations, Infinite Cooling, Lumafield, Humanetics) all already have standing exclusions, unchanged; KFI Engineers' Spring 2027 Controls Co-op excluded pending Boston-area location confirmation (same title/department pattern elsewhere on its board is Cincinnati, OH).
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 450 → 449 (-1: Draper JR003131 moved out). `checked`: 1956 → 1961 (+5). `.xlsx` file changed per `git diff --stat` (2175901 → 2181451 bytes).
+
+### Staged
+None — zero new fully-verified postings this run. (The one borderline candidate, Lincoln Lab's Tactical Autonomy Co-Op, was deliberately NOT staged because it failed verification on a title/body season contradiction — see `checked` entry above.)
+
+### Worth re-checking next time
+- **MIT Lincoln Laboratory "Tactical Autonomy Co-Op (Spring 2027)" (job 1452276600, req 43762)** — genuinely new, otherwise-strong fit, blocked only by a title-vs-body season contradiction ("Spring 2027" title, "seeking summer interns" body). Worth a direct re-read next run in case Lincoln Lab corrects the templating error one way or the other.
+- **Safran Electrical & Power req 192553** — still Cloudflare-blocked, 24th+ consecutive run, opportunistic-only, non-Boston, low priority. Continue checking only occasionally.
+- **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; worth confirming after that date whether they close on schedule or reopen again under a new cycle, consistent with this exact pair's history.
+- **Draper Laboratory JR002882 (Systems Engineering Co-Op, Spring 2027)** — remains correctly tracked in `rows`, unchanged; flagged here only because Agent A mistakenly floated it as a "possible new find" this run (it is not — verified already present since an earlier run).
+- Tracker is now at 449 rows / 1961 checked entries after 210 runs. Net this run: 0 new qualifying postings, 1 posting moved from rows to checked (confirmed taken down), 5 new checked-exclusion entries, 0 staged files. Consistent with the "essentially exhausted" state flagged since run ~204 — the obvious/common company list is saturated, and both research agents' "new finds" this run were duplicates or failed verification on inspection.
