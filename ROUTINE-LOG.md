@@ -10490,3 +10490,38 @@ None — zero new fully-verified postings this run. (The one borderline candidat
 - **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; worth confirming after that date whether they close on schedule or reopen again under a new cycle, consistent with this exact pair's history.
 - **Draper Laboratory JR002882 (Systems Engineering Co-Op, Spring 2027)** — remains correctly tracked in `rows`, unchanged; flagged here only because Agent A mistakenly floated it as a "possible new find" this run (it is not — verified already present since an earlier run).
 - Tracker is now at 449 rows / 1961 checked entries after 210 runs. Net this run: 0 new qualifying postings, 1 posting moved from rows to checked (confirmed taken down), 5 new checked-exclusion entries, 0 staged files. Consistent with the "essentially exhausted" state flagged since run ~204 — the obvious/common company list is saturated, and both research agents' "new finds" this run were duplicates or failed verification on inspection.
+
+## Run 211 — 2026-12-04 ~12:50–13:00 UTC
+
+### Repo hygiene
+Fresh container. `git fetch origin master` confirmed `origin/master` at run 210's commit (`d24d344`, dated 2026-12-04 07:03 UTC) matched the local detached HEAD exactly — ran `git checkout -B master origin/master` to re-sync the local branch ref before any edits, per the run-206/207 stale-ref methodology note. Also did a one-time check of the repo's broader contents (the `applications/` directory of pre-filled resume/application-question `.docx` files, dated back to this tracker's first fetched commit) — confirmed this predates the current prompt's `staged-applications/`-only convention and is draft/staging material consistent with the "never auto-submit" rule, not a violation; left untouched.
+
+### What was searched
+Dispatched two parallel background research agents. Agent A: direct re-check of the standing priority watchlist — MIT Lincoln Laboratory's Tactical Autonomy Co-Op (job 1452276600/req 43762, season self-contradiction from run 210) and Rapid Prototyping Aero/Mech Co-Op (job 1423005300), plus a fresh MIT LL keyword sweep, a Flex WD226382/WD226387 deadline spot-check, and a Safran req 192553 spot-check. Agent B: broad fresh sweep for new-to-tracker qualifying postings, explicitly steered off the ~45+ saturated major companies, covering recently-funded Boston-area hardtech/robotics startups and smaller engineering firms nationally.
+
+### Process note — every reported "new find" was independently grep-confirmed as a duplicate or already-excluded
+Agent A's fresh MIT LL sweep surfaced "Mechanical Engineering Co-Op (Winter/Spring 2027), Group 07-71" (req 43350/job 1434254300) and "Structural & Thermal-Fluids Engineering Co-Op (Spring/Summer 2027), Group 07-74" (job 1451968600) as apparent new finds. Agent B reported Rugged Robotics' two Houston, TX postings (jobs 4730900005/4730908005) plus re-discovered leads at VEIR, Buro Happold, Xona Space Systems, SpaceRake, Boston Engineering Corporation, Syska Hennessy, Lexington Medical, Tutor Intelligence, Walden Robotics, Infinite Cooling, and Fourth Power as if newly found. A grep pass against the real current `build.mjs` (not trusting either agent's own "new" framing, per standing methodology) confirmed every single one of these was already present in `rows` or `checked` from an earlier run, unchanged. This was a fully clean-sweep run for that discipline — see dedicated `checked` entries below for exact details.
+
+### Added to `rows`
+None this run.
+
+### Moved from `rows` to `checked`
+None this run.
+
+### Added to `checked` (4 new entries)
+- **MIT Lincoln Laboratory watchlist re-check batch** — Tactical Autonomy Co-Op (job 1452276600/req 43762) reconfirmed unchanged: still open, still self-contradicts ("Spring 2027" title vs. "seeking summer interns" body). Rapid Prototyping Aero/Mech Co-Op (job 1423005300) reconfirmed unchanged: still no season in the body, but noted for the record that the posting's own URL slug tags it "(Fall 2026)" — Lincoln Lab's own metadata disagrees with its visible body text; Fall-2026-only (not stated as continuing through Spring 2027) still doesn't clear the bar. Fresh keyword sweep found one genuinely new-to-tracker req, "Tactical Satellite Communications Co-Op, Spring 2027 (Group 06-64)" (req 43586, job 1452675600) — confirmed open but discipline-mismatched (CS/Electrical/Telecom only). Also noted (titles alone make the mismatch clear, not independently opened): "AI Technology and Systems Co-Op" and "Cyber Security Co-op" (both Winter/Spring 2027).
+- **Spaceium** — "Mechanical/Electrical Intern (Winter 27)" — new-to-tracker lead, excluded on location (Ottawa, Canada, not the US).
+- **Dedup-confirmed non-new batch** — MIT LL Group 07-71 (req 43350/job 1434254300, already in `rows` since ~run 199) and Group 07-74 (job 1451968600, already excluded since run 196 on combined-term grounds); Rugged Robotics Mechanical Engineering Intern/Co-op (job 4730900005, already in `rows` since the run ~133/149 era) and Robotic Software Intern/Co-op (job 4730908005, already excluded since 2026-10-12 on discipline grounds); VEIR, Buro Happold, Xona Space Systems, SpaceRake, Boston Engineering Corporation, Syska Hennessy, Lexington Medical, Tutor Intelligence, Walden Robotics, Infinite Cooling, and Fourth Power — all already carry standing entries, this run's re-checks consistent with those, unchanged.
+- **Flex/Safran low-priority watchlist** — Flex WD226382/WD226387: this run's fetch attempt got an HTTP 500 from Flex's Workday tenant, so the 2026-12-18 deadline/live status could not be independently reconfirmed or refuted this run (not critical — deadline hasn't passed, `rows` entries unchanged). Safran req 192553 — still HTTP 403 Cloudflare-blocked, 25th+ consecutive run.
+
+### Spreadsheet regenerated
+`npm install xlsx --no-save && node build.mjs` → printed `done`. `rows`: 449 → 449 (no change). `checked`: 1961 → 1965 (+4). `.xlsx` file changed per `git diff --stat` (2181451 → 2187220 bytes).
+
+### Staged
+None — zero new fully-verified postings this run.
+
+### Worth re-checking next time
+- **MIT Lincoln Laboratory "Tactical Autonomy Co-Op (Spring 2027)" (job 1452276600, req 43762)** — still self-contradictory (title vs. body), still otherwise a strong fit. Keep re-checking in case Lincoln Lab fixes the templating error either direction.
+- **Safran Electrical & Power req 192553** — still Cloudflare-blocked, 25th+ consecutive run, opportunistic-only, non-Boston, low priority. Continue checking only occasionally.
+- **Flex WD226382/WD226387 (Hollis/Nashua, NH)** — both close 2026-12-18; worth confirming after that date whether they close on schedule or reopen under a new cycle. This run's Flex fetch hit an HTTP 500 (unrelated to the deadline itself) — worth a cleaner fetch or Playwright render next run.
+- Tracker is now at 449 rows / 1965 checked entries after 211 runs. Net this run: 0 new qualifying postings, 0 postings moved from rows to checked, 4 new checked-exclusion entries, 0 staged files. Both research agents' "new finds" this run were, without exception, already-tracked duplicates or already-excluded items — the strongest clean-sweep run yet for the "essentially exhausted" state flagged since run ~204.
