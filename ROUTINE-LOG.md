@@ -87,3 +87,4 @@ KDP off-discipline Fall 2027 co-ops (Quality Systems, PEM, R&D Coffee Process, m
 
 ### ⚠️ Push failed (run 2)
 `git push origin master` was refused with HTTP 403. The cloud git proxy said `Svvipee/internship-tracker-2026` is not in this session's authorized repository set. A request to attach the repo for push was also denied. This run's commit exists only in the ephemeral sandbox and will be lost when the container is reclaimed. **Fix:** in the scheduled task's settings, add `Svvipee/internship-tracker-2026` as a source repository (and reconnect GitHub at claude.ai/connect-github if needed). The next run should re-find the same postings, since all were still live on 2026-12-05.
+**Update, same run:** the repo was then attached with push access, and commit `dff590c` was pushed to `origin/master`. The push failure above is resolved. If a future run hits the same 403, the scheduled task's repo source needs re-adding.
