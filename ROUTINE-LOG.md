@@ -48,3 +48,42 @@ GE Aerospace (multiple Fall-2027-titled reqs, all returned HTTP 410 Gone on dire
 - **General Dynamics Electric Boat**, **Insulet**, **Locus Robotics** — all run recurring seasonal/6-month cohorts and are likely to post Fall 2027 reqs eventually; none exist yet.
 - **Hermeus's 2 Partial postings** (Atlanta Structures/Mechanical req 60b5d40a, Jacksonville Propulsion Test req d2651ecb) — confirm directly with Hermeus or via the live application form whether Fall is genuinely available for these two specific reqs, since the body text doesn't corroborate the title's claim.
 - Tracker is now at 8 rows / 23 checked entries after 1 run (fresh Fall 2027 tracker, reset from the prior 214-run Winter26/Spring27 tracker). This is a strong first-pass yield for a term this far out — most companies simply haven't opened Fall 2027 yet, so future runs should expect low/zero net-new for a while until that recruiting wave starts (likely Jan-Mar 2027 based on Draper's own stated February posting pattern).
+
+---
+
+## Run 2 — 2026-12-05 17:47 UTC (scheduled routine)
+
+### What was searched
+- Queried public ATS APIs directly: Greenhouse (Anduril, SpaceX, Relativity, Rocket Lab, Formlabs, Divergent, Epirus, Astranis, Agility Robotics, Re:Build Manufacturing, MetOx + ~25 boards that returned 0), Lever (Hermeus, Dexterity, ~25 others that returned nothing), Ashby (Saronic, Skydio, 1X, Radiant, Boom, Impulse, etc.). Scanned titles AND bodies for "Fall 2027".
+- Web searches: "Fall 2027" mechanical co-op / aerospace intern / Massachusetts co-op / manufacturing-robotics-controls co-op; Lutron, Re:Build, Pratt & Whitney, KDP/Lincoln Electric/Olin/Hydrite/Ahlstrom.
+- Found and fully enumerated two employer portals with real Fall 2027 cycles: **Lutron's student iCIMS portal** (studentopportunities-lutron.icims.com) and **Keurig Dr Pepper's careers site** (its 2027 Fall Co-op Program runs Jul 12 – Dec 10, 2027, with several Burlington, MA roles). Also crawled jobs.lincolnelectric.com.
+- Re-checked Hermeus's 2 Partial reqs (60b5d40a, d2651ecb): bodies unchanged (still no Fall line), so both stay Partial.
+
+### Added to `rows` (17 new — all fully verified, 0 Partial)
+- **Boston-area (4):** Lutron — Fall 2027 Mechanical Engineering Co-Op, **Boston, MA** ($29–$42.50/hr, GPA ≥3.20); KDP — Fall 2027 Co-ops in **Burlington, MA**: Mechanical Test & Reliability, Appliance Engineering (ME/SW/EE/IE), Cost Engineering (all $31/hr + $5k sign-on).
+- **KDP elsewhere (7):** Quality Engineer (Essex Jct, VT), Mechanical Engineering (Spartanburg, SC), Process Engineering (Spartanburg, SC), Manufacturing Engineering (Houston, TX), Manufacturing Engineering (Victorville, CA), Manufacturing Supply Chain Productivity (Frisco, TX), Process Engineer (Knoxville, TN; title says Fall 2027 but body says Jul 2027–Jul 2028, flagged in Notes).
+- Lutron — Fall 2027 Supply Chain Engineering Co-Op (Lehigh Valley, PA) and (Austin, TX): industrial-engineering-adjacent.
+- Re:Build Manufacturing — Mechanical Engineering Co-op (Summer-Fall 2027), Rochester, NY: a continuous 6-month co-op, first published 2026-12-01 (fresh). US citizen/PR required.
+- MetOx International — Mechanical Engineering Co-Op/Intern (Summer & Fall 2027), Houston, TX: the co-op option is continuous Jun–Dec 2027.
+- Hermeus — Flight Operations & Airworthiness Engineering Intern - Spring/Summer/Fall 2027, Atlanta, GA: the body explicitly lists a Fall term (Sep–Dec). Missed by run 1.
+- Lincoln Electric — Engineering Fall 2027 Co-op, Euclid, OH (Sep 7 – Dec 9, 2027).
+- Freshness note: most of these (Lutron, KDP) were posted Aug–Sep 2026, well over 3 weeks ago. Those employers simply opened their Fall 2027 cycle early. They are still live and open.
+
+### Added to `checked` (6 new entries)
+KDP off-discipline Fall 2027 co-ops (Quality Systems, PEM, R&D Coffee Process, marketing/IT/procurement); Lutron Supply Chain Specialist co-ops (business); wrong-season siblings at Lutron/KDP/Lincoln Electric; Hermeus Test & Ops intern (Spring/Summer only); unconfirmed aggregator-only leads (Pratt & Whitney East Hartford Fall 2027 ME co-op, Aerospace Corp, Lincoln Electric Plymouth MI controls); Ahlstrom/Olin/Hydrite (no official Fall 2027 posting).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 8 → 25. `checked`: 23 → 29. `.xlsx` changed (39552 → 67530 bytes).
+
+### Staged
+17 drafts in `staged-applications/` (one per new row): the Lutron x3, KDP x10, Re:Build, MetOx, Hermeus Flight Ops, and Lincoln Electric. These are drafts only. Nothing was submitted.
+
+### Worth re-checking next time
+- **Pratt & Whitney (RTX) East Hartford, CT**: aggregators list a "Mechanical Engineering Co-op (Fall 2027)" (Aug–Dec 2027, GPA 3.0). RTX's Workday returned 429 this run. Try to find the direct globalhr.wd5.myworkdayjobs.com req URL and add it as Partial if found.
+- **KDP Burlington, MA**: KDP keeps adding Fall 2027 co-ops (newest seen were posted Oct–Nov 2026). Re-crawl via the search-jobs/results JSON endpoint with Keywords=Fall+2027.
+- **Lutron student portal**: re-crawl `/jobs/search?searchKeyword=2027` for new Fall 2027 engineering reqs (e.g., Manufacturing/Mechanical in other cities).
+- **Re:Build Manufacturing**: also has Spring/Summer/Fall 2027 "Automation & Controls" and "Process & Mechanical" co-op/intern reqs indexed on aggregators. They were not on the current Greenhouse board body scan, so re-check.
+- Carry-overs from run 1: GE Aerospace (Lynn, MA), Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the Hermeus Partial reqs.
+
+### ⚠️ Push failed (run 2)
+`git push origin master` was refused with HTTP 403. The cloud git proxy said `Svvipee/internship-tracker-2026` is not in this session's authorized repository set. A request to attach the repo for push was also denied. This run's commit exists only in the ephemeral sandbox and will be lost when the container is reclaimed. **Fix:** in the scheduled task's settings, add `Svvipee/internship-tracker-2026` as a source repository (and reconnect GitHub at claude.ai/connect-github if needed). The next run should re-find the same postings, since all were still live on 2026-12-05.
