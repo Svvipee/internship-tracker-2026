@@ -88,3 +88,40 @@ KDP off-discipline Fall 2027 co-ops (Quality Systems, PEM, R&D Coffee Process, m
 ### ⚠️ Push failed (run 2)
 `git push origin master` was refused with HTTP 403. The cloud git proxy said `Svvipee/internship-tracker-2026` is not in this session's authorized repository set. A request to attach the repo for push was also denied. This run's commit exists only in the ephemeral sandbox and will be lost when the container is reclaimed. **Fix:** in the scheduled task's settings, add `Svvipee/internship-tracker-2026` as a source repository (and reconnect GitHub at claude.ai/connect-github if needed). The next run should re-find the same postings, since all were still live on 2026-12-05.
 **Update, same run:** the repo was then attached with push access, and commit `dff590c` was pushed to `origin/master`. The push failure above is resolved. If a future run hits the same 403, the scheduled task's repo source needs re-adding.
+
+---
+
+## Run 3 — 2026-12-06 01:04 UTC (scheduled routine)
+
+### What was searched
+- **KDP** live search JSON (Keywords "Fall 2027"). All 13 tracked KDP Fall 2027 rows are still listed. One new Fall 2027 co-op was found: Quality Assurance, Williamson, NY. It is food-science focused, so it went to `checked`.
+- **Lutron** student iCIMS portal (keyword 2027, all pages). Tracked reqs 5380, 5395 and 5398 are still live. No new Fall 2027 engineering reqs.
+- **Greenhouse API** body scan of ~130 boards (Anduril, SpaceX, Relativity, Rocket Lab, Formlabs, Re:Build, MetOx, Ursa Major, Skyryse, Scale AI, AMCA, many Boston hardtech/robotics/climate boards). No new qualifying postings.
+- **Lever API** body scan (~100 boards). New: **Foth** Mechanical Packaging Systems Engineering Co-op (Summer/Fall 2027). The Zoox hits were all Summer 2027.
+- **Ashby API** (~110 slugs). Only Saronic, Skydio and Radiant resolved, and none had a Fall 2027 match.
+- **RTX Workday JSON API** (globalhr.wd5 / REC_RTX_Ext_Gateway). This worked this run, unlike run 2's 429. It found 24 Fall-2027-related reqs, mostly Collins Aerospace Summer/Fall 2027 co-ops in Cedar Rapids, IA. The API rate-limits hard: after ~25 detail calls it returned 429 for several minutes.
+- Pratt & Whitney East Hartford re-check (flagged in run 2): no Fall 2027 req is in RTX's live search, so it went to `checked`.
+- Web searches for "Fall 2027" / "Summer/Fall 2027" co-op terms in MA, aerospace and manufacturing. Leads checked: MIT Lincoln Lab fall ME co-op (filled, 2026 cycle), Re:Build Optimation (closed), GE Appliances Louisville (410), AMCA (Summer).
+
+### Added to `rows` (21 new — all fully verified, 0 Partial)
+- **Foth** — Mechanical Packaging Systems Engineering Co-op (Summer/Fall 2027), Green Bay, WI.
+- **Collins Aerospace (RTX)** — 20 Summer→Fall 2027 continuous co-ops. Each one showed canApply=true in RTX's own Workday API.
+  - 18 are in Cedar Rapids, IA: systems engineering x13 (incl. Open Systems Solutions x2 with Secret clearance, SOA CAAS, A2G, Systems Integration, AVI MIL FMS/DAS), CH-53K Systems Eng x2, Display Systems, and Avionics Computer Systems.
+  - Manufacturing Electrical Engineering, Manchester, IA (June–Dec; accepts ME/Aero/Mfg majors).
+  - Head-up Guidance Systems Engineering, Wilsonville, OR.
+  - Most need US citizenship or US-person status, and two need a Secret clearance. Pay was captured for only one req (7k–2k annualized range).
+  - None are Boston-area. Freshness: two were posted 18 days ago; the rest are 30+ days old but still open.
+
+### Added to `checked` (6 new entries)
+KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mississauga, Canada structural intern; Pratt & Whitney East Hartford (no Fall 2027 req in RTX search); MIT Lincoln Lab fall ME co-op (filled); Re:Build Optimation / GE Appliances Louisville / AMCA (closed, 410, or Summer); Zoox / Scale AI false positives (Summer 2027).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 25 → 46. `checked`: 29 → 35. `.xlsx` changed (67530 → 97996 bytes).
+
+### Staged
+21 new drafts in `staged-applications/`: the Foth packaging co-op, plus one per Collins req (`collins-aerospace-*-<req>.md`). These are drafts only. Nothing was submitted.
+
+### Worth re-checking next time
+- **RTX Workday**: pace detail calls (≥8 s apart) to avoid 429. Capture pay ranges and citizenship lines for the Collins reqs where this run's excerpt missed them. Also search "Raytheon co-op 2027" and "Andover"/"Marlborough"/"Tewksbury" for any MA Fall 2027 reqs.
+- **GE Aerospace**: the Workday tenant guess (geaerospace.wd5) hit 429 this run and is unconfirmed. Try the careers.geaerospace.com Phenom API.
+- Carry-overs: KDP Burlington MA (new co-ops keep appearing), Lutron portal, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
