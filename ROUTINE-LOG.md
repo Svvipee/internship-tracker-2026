@@ -161,3 +161,43 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Bose (Framingham, MA):** has at least one Fall 2027 co-op. Check for mechanical/hardware Fall 2027 reqs.
 - **GE Aerospace:** still no Fall 2027 reqs on the live search.
 - Carry-overs: Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 5 — 2026-12-06 14:55 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned in this sandbox again. It was attached with push access and cloned at the start of the run.
+- **Web searches:** "Fall 2027" ME co-op Massachusetts; "Fall 2027" co-op at Boston Scientific / Bose / Insulet / Electric Boat; "Summer/Fall 2027" manufacturing co-op; "Fall 2027" aerospace/robotics/ME intern; Cook Medical Fall 2027; Parker Hannifin 2027 co-op.
+- **Direct portal checks:** Cook Medical iCIMS (keywords "2027" and "co-op"), Cretex/QTS iCIMS ("2027"), Owens Corning ("Fall 2027"), TE Connectivity req 154820, Boston Scientific Maple Grove req, and the KDP "Fall 2027" search page (no new engineering co-ops; the only new ones are marketing, e-commerce and app development).
+- Parker Hannifin's Workday API did not answer and Monster returned 403, so Parker could not be checked at the source.
+- No Massachusetts Fall 2027 engineering posting turned up this run. MIT Lincoln Lab, Berkshire Grey, Applied Materials Gloucester, Locus Robotics and Reframe still show only Fall 2026 or Spring 2027.
+
+### Added to `rows` (3 new — all fully verified, 0 Partial)
+- **Cook Medical (Cook Inc.)** — Manufacturing Engineering Co-op - Fall 2027, Bloomington, IN (req 19847).
+- **Cook Medical (Cook Polymer Technology)** — Manufacturing Engineering (Fall 2027 Co-op), Bloomington, IN (req 19988). 16 weeks, housing stipend.
+- **Quality Tech Services (Cretex Medical)** — Engineering Co-Op - Summer/Fall 2027, Bloomington, MN. One continuous co-op, end of May – Dec 2027, $25/hr, open to ME/Mfg/IE.
+- None are Boston-area. No post dates were shown on any of the three.
+
+### Added to `checked` (4 new entries)
+- Owens Corning Fall 2027 Manufacturing Engineering co-op (Toledo, OH): filled.
+- TE Connectivity "Manufacturing Engineering Co-op (JUNE 2027 START)" (NC): live, but no end date or term length, so Fall 2027 is not confirmed.
+- QTS Sterilization Co-Op Summer/Fall 2027: biology/microbiology role, off-discipline.
+- Boston Scientific Maple Grove R&D co-op (no longer posted), the expired xtalks mirror of the Cook req, and Parker Hannifin Manitowoc (could not reach a primary source).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 48 → 51. `checked`: 39 → 43. `.xlsx` changed (103531 → 109916 bytes).
+
+### Staged
+3 new drafts in `staged-applications/`: `cook-medical-manufacturing-engineering-co-op-fall-2027-req19847.md`, `cook-polymer-technology-manufacturing-engineering-fall-2027-co-op-req19988.md`, `quality-tech-services-engineering-co-op-summer-fall-2027.md`. These are drafts only. Nothing was submitted.
+
+### Not re-checked this run
+- The 20 Collins (RTX Workday) rows and the Partial Collins req 01887850 were not re-checked this run.
+- The Hermeus, Lutron, Anduril, Foth, Re:Build, MetOx and Lincoln Electric rows were not re-fetched. KDP rows still appear in KDP's live "Fall 2027" search.
+
+### Worth re-checking next time
+- **Parker Hannifin (Manitowoc, WI):** "2027 Manufacturing Engineering Co-Op" and "2027 Automation Engineering Co-Op" reportedly offer a May–Dec 2027 option. Find the primary posting on Parker's careers site.
+- **TE Connectivity:** check whether req 154820 (or siblings) states a term that covers Fall 2027.
+- **Cook Medical iCIMS:** new Fall 2027 reqs may appear (R&D, Quality, Post-Market engineering co-ops have run in past Fall cycles).
+- **RTX Workday:** re-confirm the Collins rows if it answers; do not work around Cloudflare.
+- Carry-overs: Boston Scientific (watch for MA Summer/Fall 2027 reqs), Bose, GE Aerospace, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
