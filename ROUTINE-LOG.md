@@ -201,3 +201,35 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Cook Medical iCIMS:** new Fall 2027 reqs may appear (R&D, Quality, Post-Market engineering co-ops have run in past Fall cycles).
 - **RTX Workday:** re-confirm the Collins rows if it answers; do not work around Cloudflare.
 - Carry-overs: Boston Scientific (watch for MA Summer/Fall 2027 reqs), Bose, GE Aerospace, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 6 — 2026-12-06 20:28 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned again. It was attached with push access and cloned at the start of the run. The worker restarted twice mid-run, but the clone survived.
+- **Web searches:** "Fall 2027" ME co-op Massachusetts; "Fall 2027" aerospace/robotics/manufacturing co-op; "Summer/Fall 2027" mechanical/manufacturing co-op; "Fall 2027" co-op Boston/Cambridge/Waltham/Burlington; "July - December 2027"; GE Aerospace Fall 2027 (several queries); Parker Hannifin 2027 Manitowoc; Collins IE Summer/Fall 2027; ATS-scoped (Lever/Greenhouse/Ashby/Workday) "Fall 2027" ME co-op.
+- **Direct checks:** careers.geaerospace.com search ("Fall 2027", "co-op 2027"; server-rendered results only; the Phenom widgets API call was blocked by this sandbox's permission policy, so it was not used); GE Vernova R5051597; Foth Lever board (API); SharkNinja Greenhouse board (API, full); VEIR Greenhouse board (no co-op returned); CESO Lever posting; WayUp Collins IE co-op; Dice and UNC Charlotte mirrors of the GE reqs; Handshake preview of the GE Engines co-op.
+
+### Added to `rows` (0)
+- None. No new posting met the verification bar.
+- Foth's "Mechanical Packaging Systems Engineering Co-op (Summer/Fall 2027)" came up again. It is already tracked (run 3) and is still live on Lever's API.
+
+### Added to `checked` (2 entries)
+- **GE Aerospace, Fall 2027 re-check:** Engines Engineering Co-op (Cincinnati OH / **Lynn, MA**), Systems Eng (Avionics) and Manufacturing Eng (both Returning Students only), and Unison. All mirrors are 410 or closed. The Handshake preview has no apply link, req ID or status. Not added; this matches run 1's finding.
+- **GE Vernova / Collins / CESO / SharkNinja:** GE Vernova returns 404. The Collins IE Summer/Fall 2027 co-op is closed on WayUp. The CESO posting was removed. SharkNinja has only Spring 2027 and Summer 2027 reqs.
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 51 → 51. `checked`: 43 → 45. `.xlsx` changed (109916 → 112183 bytes).
+
+### Staged
+- None. There were no new fully verified postings.
+
+### Not re-checked this run
+- The Collins (RTX Workday) rows were not re-checked. Neither were the KDP, Lutron, Hermeus, Anduril, Re:Build, MetOx, Lincoln Electric, Boston Scientific, Cook or QTS rows. Only Foth's two rows were re-confirmed as live.
+
+### Worth re-checking next time
+- **GE Aerospace (Lynn, MA option):** watch for reposted "Engines Engineering Co-op – US – Fall 2027" reqs, especially from January 2027 (GE's FAQ says September co-op applications open in January). Grad date must be on or after July 2028.
+- **SharkNinja (Needham, MA):** has a large Spring/Summer 2027 board. Watch for a "Fall 2027 (July–December)" ME co-op wave; the Fall 2026 wave existed.
+- **Parker Hannifin (Manitowoc, WI):** a May–Dec 2027 co-op option is still mirrored on Handshake and Monster. A primary Parker posting has still not been found.
+- Carry-overs: RTX Workday Collins rows (do not work around Cloudflare), Boston Scientific MA, Bose, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, the 2 Hermeus Partial reqs, Cook Medical iCIMS, and TE Connectivity.
