@@ -125,3 +125,39 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **RTX Workday**: pace detail calls (≥8 s apart) to avoid 429. Capture pay ranges and citizenship lines for the Collins reqs where this run's excerpt missed them. Also search "Raytheon co-op 2027" and "Andover"/"Marlborough"/"Tewksbury" for any MA Fall 2027 reqs.
 - **GE Aerospace**: the Workday tenant guess (geaerospace.wd5) hit 429 this run and is unconfirmed. Try the careers.geaerospace.com Phenom API.
 - Carry-overs: KDP Burlington MA (new co-ops keep appearing), Lutron portal, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 4 — 2026-12-06 06:55 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned in this sandbox. It was attached and cloned at the start of the run.
+- **RTX Workday** (globalhr.wd5): every request got a **Cloudflare 429 challenge** this run, including single GETs. The block was not worked around. The 20 Collins rows from run 3 could not be re-confirmed, so they were left unchanged.
+- **KDP:** searched "Fall 2027" (4 pages) and fetched every tracked KDP URL directly. All 10 tracked KDP rows are still live with an Apply button. No new KDP engineering Fall 2027 co-ops.
+- **Lutron** student iCIMS portal (keyword 2027, 3 pages): reqs 5380, 5395 and 5398 are still listed. No new Fall 2027 engineering reqs.
+- **ATS body scan** for "Fall 2027" / "Summer/Fall 2027": ~150 Greenhouse, Lever and Ashby slugs, 55 resolved. The only hits were already-tracked rows (Re:Build, MetOx, Hermeus x7, Foth x2) plus Zoox and Palantir false positives. The full Anduril board (2,603 jobs) still has only one Fall 2027 req, already tracked (5280611007).
+- **Web searches:** "Fall 2027" ME co-op Massachusetts; Fall 2027 aero/manufacturing/robotics; "Fall 2027 Co-op" engineering; "Summer/Fall 2027" ME co-op; Bose; Boston Scientific.
+- **Direct site searches:** Boston Scientific (jobs.bostonscientific.com, "co-op"), GE Aerospace (careers.geaerospace.com, "Fall 2027"), Applied Materials ("Fall 2027").
+
+### Added to `rows` (2)
+- **Boston Scientific — Process Development Co-op - Summer/Fall 2027**, Arden Hills, MN. **Fully verified.** Posted 2026-12-02. One continuous co-op running May 17/24 – Dec 17, 2027. Open to ME majors. Requires no-sponsorship work authorization.
+- **Collins Aerospace — Mechanical Engineering Co-op (Summer/Fall 2027)**, Cedar Rapids, IA, req 01887850. **Partial.** RTX Workday was blocked, so the details come only from a zapply.jobs mirror.
+
+### Added to `checked` (4)
+- Boston Scientific: Packaging co-op (requires a Packaging major) plus 5 "no longer posted" reqs.
+- GE Aerospace and Applied Materials: no Fall 2027 req found.
+- Bose: Fall 2027 Agentic AI co-op, a software role.
+- RTX: Workday blocked; aggregator mirrors expired.
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 46 → 48. `checked`: 35 → 39. `.xlsx` changed (97996 → 103531 bytes).
+
+### Staged
+`staged-applications/boston-scientific-process-development-co-op-summer-fall-2027.md`. This is a draft only; nothing was submitted. The Partial Collins req was not staged.
+
+### Worth re-checking next time
+- **RTX Workday:** re-confirm the 20 Collins rows and upgrade req 01887850 from Partial if the API answers. If it is still blocked, note it again; do not work around Cloudflare.
+- **Boston Scientific:** search periodically. New Summer/Fall 2027 co-op reqs are appearing (the Process Development req was posted Dec 2). Look especially for Marlborough/Waltham, MA versions.
+- **Bose (Framingham, MA):** has at least one Fall 2027 co-op. Check for mechanical/hardware Fall 2027 reqs.
+- **GE Aerospace:** still no Fall 2027 reqs on the live search.
+- Carry-overs: Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
