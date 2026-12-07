@@ -267,3 +267,35 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Hydrite:** watch its Greenhouse board (hydritechemicalco) for Fall 2027 engineering co-ops.
 - **jobs.solidprofessor.com "fall-2027-co-op-jobs":** a useful lead list (157 results; only the first 20 were reviewed this run). Review more of it next time, verifying each lead at the employer's own site.
 - Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Parker Hannifin, TE Connectivity, Bose, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, the 2 Hermeus Partial reqs.
+
+---
+
+## Run 8 — 2026-12-07 18:57 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned again. It was attached with push access and cloned at the start of the run. The run was briefly interrupted by Hamza (a permission question) and then resumed.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" co-op Massachusetts; "Summer/Fall 2027" manufacturing co-op; "Fall 2027" aero/robotics/ME intern; "July–December 2027" co-op; "Fall 2027 co-op" engineer; "Fall 2027" co-op on Greenhouse/Lever/Ashby; Parker Hannifin Manitowoc 2027; Bose Fall 2027; Sikorsky/P&W/Textron Aviation/Spirit/Cummins/Whirlpool Fall 2027; Fall 2027 IE/materials/controls co-op; Caterpillar Reman co-op.
+- **ATS API body scan** for Fall 2027: about 95 Greenhouse boards and 21 Lever boards. The only hits were rows already tracked, which are all still live: Anduril 5280611007, Re:Build 4759158005, MetOx 5471476008, all 8 Hermeus reqs, and both Foth reqs. Zoox and Palantir were false positives.
+- **Direct checks:** Lila Sciences Greenhouse (Cambridge, MA co-ops), SRC Jobvite, Built In (ACS), Paylocity 4355682, Handshake previews (Alliance, Safran, GE x2), Simplify (Collins Rockford), WayUp (Textron), careers.geaerospace.com, Dice GE (410), careers.caterpillar.com. The cat.wd5 Workday showed a captcha, which was not worked around.
+- **jobs.solidprofessor.com:** the page loads its results with JavaScript, so its "Load more" and ?page=N return the same first 20 listings. The first 20 were re-reviewed and are all tracked, already checked, or off-discipline (CORRE civil, MSA water, AES transmission, Foth electrical).
+
+### Added to `rows` (0)
+- None. No new posting met the verification bar.
+
+### Added to `checked` (2 entries)
+- **Caterpillar Reman (Corinth/Booneville, MS):** an aggregator snippet describes a rotation starting Fall 2027, but no primary posting was reachable. Unverifiable.
+- **Batch:** Lila Sciences Cambridge co-ops (no term stated); Collins Rockford materials co-op (inactive); Textron Aviation Wichita (closed); SRC (Summer 2027); ACS (removed); Midwest Aerospace Casting (no dates); GE Aerospace Fall 2027 (still 410 or no apply link).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 52 → 52. `checked`: 49 → 51. `.xlsx` changed (117311 → 119435 bytes).
+
+### Staged
+- None. There were no new fully verified postings.
+
+### Not re-checked this run
+- Collins (RTX Workday) rows; KDP, Lutron, Lincoln Electric, Boston Scientific, Cook, QTS and Medical Murray rows (the portals were re-crawled in run 7).
+
+### Worth re-checking next time
+- **Caterpillar Reman:** look for the Fall-2027-start req on careers.caterpillar.com (try a search for "Reman Engineering Co-Op" or browse Mississippi locations).
+- **Lila Sciences (Cambridge, MA):** watch for Fall 2027 term wording on the Mechatronics co-op (4465068009) or new co-op reqs.
+- Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Parker Hannifin, TE Connectivity, Bose, X-ES, Hydrite, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
