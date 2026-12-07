@@ -233,3 +233,37 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **SharkNinja (Needham, MA):** has a large Spring/Summer 2027 board. Watch for a "Fall 2027 (July–December)" ME co-op wave; the Fall 2026 wave existed.
 - **Parker Hannifin (Manitowoc, WI):** a May–Dec 2027 co-op option is still mirrored on Handshake and Monster. A primary Parker posting has still not been found.
 - Carry-overs: RTX Workday Collins rows (do not work around Cloudflare), Boston Scientific MA, Bose, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, the 2 Hermeus Partial reqs, Cook Medical iCIMS, and TE Connectivity.
+
+---
+
+## Run 7 — 2026-12-07 00:58 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned again. It was attached with push access and cloned at the start of the run.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" co-op Massachusetts; "Fall 2027" aero/robotics/manufacturing intern; "Summer/Fall 2027" co-op; "Fall 2027" co-op Workday / iCIMS / Greenhouse / Lever / Ashby; "July–December 2027" co-op; Boston/Waltham/Burlington/Cambridge/Andover Fall 2027; Teradyne/Hologic/MKS/Waters/Thermo Fisher/Medtronic Fall 2027; CT/NH/RI/ME Fall 2027; X-ES, Medical Murray, Hydrite.
+- **Portal re-crawls:** Lutron student iCIMS (2027, 3 pages), KDP "Fall 2027" search (4 pages), Cook Medical iCIMS, QTS iCIMS, Boston Scientific search, Electric Boat iCIMS, Hydrite Greenhouse API, Medical Murray ADP feed, xes-inc.com careers.
+- **Aggregator lead lists:** the jobs.solidprofessor.com "Fall 2027 co-op" listing surfaced Medical Murray and Hydrite.
+
+### Added to `rows` (1, fully verified)
+- **Medical Murray — Engineering Co-op/Internship Fall 2027**, North Barrington, IL. $22/hr. Medical-device R&D (SolidWorks, catheter prototyping). Open to BS/MS ME or BME students. Confirmed live in the employer's own ADP Workforce Now feed (req 274389288790_1, posted 2026-09-14). Not Boston-area.
+
+### Added to `checked` (4 entries)
+- Hydrite: the Fall 2027 co-ops appear only on a mirror, not on Hydrite's live Greenhouse board.
+- X-ES: the Summer/Fall 2027 Technology Development co-op could not be reached at the source (404s; the careers page shows no posts).
+- Mercury Huntsville (closed), Alliance Laundry (410 / Spring–Summer), Louisville Dice (410), GM (404), Safran (Spring 2027).
+- Portal re-crawl summary: no new Fall 2027 engineering reqs at Lutron, KDP, Cook, QTS, Boston Scientific or Electric Boat. All tracked reqs at those portals are still listed.
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 51 → 52. `checked`: 45 → 49. `.xlsx` changed (112183 → 117311 bytes).
+
+### Staged
+`staged-applications/medical-murray-engineering-co-op-internship-fall-2027.md`. This is a draft only. Nothing was submitted.
+
+### Not re-checked this run
+- Collins (RTX Workday), Hermeus, Anduril, Re:Build, MetOx, Lincoln Electric and Foth rows were not re-fetched.
+
+### Worth re-checking next time
+- **X-ES (Verona, WI):** watch xes-inc.com/careers for a Summer/Fall 2027 (May–Dec) co-op repost.
+- **Hydrite:** watch its Greenhouse board (hydritechemicalco) for Fall 2027 engineering co-ops.
+- **jobs.solidprofessor.com "fall-2027-co-op-jobs":** a useful lead list (157 results; only the first 20 were reviewed this run). Review more of it next time, verifying each lead at the employer's own site.
+- Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Parker Hannifin, TE Connectivity, Bose, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, the 2 Hermeus Partial reqs.
