@@ -299,3 +299,41 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Caterpillar Reman:** look for the Fall-2027-start req on careers.caterpillar.com (try a search for "Reman Engineering Co-Op" or browse Mississippi locations).
 - **Lila Sciences (Cambridge, MA):** watch for Fall 2027 term wording on the Mechatronics co-op (4465068009) or new co-op reqs.
 - Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Parker Hannifin, TE Connectivity, Bose, X-ES, Hydrite, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 9 — 2026-12-08 00:53 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned again. It was attached with push access and cloned at the start of the run.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" engineering co-op Massachusetts; "Summer/Fall 2027" manufacturing co-op; "Fall 2027" aero/robotics/controls intern; "July–December 2027" co-op; Fall 2027 hardware co-op Boston/Cambridge/Waltham/Burlington/Bedford; Caterpillar/Cummins/Whirlpool/Kohler/Rockwell/Emerson Fall 2027; "Fall 2027" ME intern on Greenhouse/Lever/Ashby/Workday; Rockwell Chelmsford 2027; Ag Leader; Caterpillar Reman.
+- **Portal re-crawls:** KDP "Fall 2027" (5 pages), Lutron student iCIMS (keyword 2027, 4 pages), Alliance Laundry iCIMS (keyword co-op), Boston Scientific search ("fall 2027", "summer/fall 2027", "co-op 2027"), Greenhouse API for SharkNinja / Hydrite / Lila Sciences (no Fall 2027 body hits), Lever API for Pivotal and the 2 Hermeus Partial reqs.
+- **Direct checks:** Caterpillar R0000380509, Ag Leader (aghires), Bosch (WayUp), Allen Control Systems (Built In), Dice Louisville, Rockwell (Simplify + RippleMatch Greenhouse copies), joinrunway Caterpillar Reman.
+
+### Added to `rows` (2, both fully verified)
+- **Alliance Laundry Systems — Innovation Engineer Co-op - Fall Term**, Ripon, WI (iCIMS 13126). Body: "for the Summer/Fall 2027 term". Posted 2026-11-12. ME/IE/EE.
+- **Alliance Laundry Systems — Manufacturing Process Engineering Co-Op**, Ripon, WI (iCIMS 13128). Term options Jan–Aug 2027 **or May–Dec 2027**; only the May–Dec option qualifies (noted in the row). Posted 2026-09-15.
+- Neither is Boston-area (~901 mi).
+
+### Added to `checked` (5 entries)
+- Rockwell Automation Chelmsford, MA EE co-op (Jun–Dec 2027): off-discipline (firmware/sensing) and no primary posting reachable (Workday captcha, not worked around).
+- Alliance Embedded Firmware co-op (CS, off-discipline).
+- Caterpillar 2027 Corporate Parallel Co-op (summer full-time + part-time school year, not a fall co-op term); Caterpillar Reman Fall-2027-start still unverifiable.
+- Ag Leader (404), Bosch (Spring-anchored rotations), Pivotal Fall GNC (removed; Summer only), Allen Control Systems (removed), Dice Louisville (410), BSci Design Assurance intern (no Fall term).
+- Re-crawl summary: no new KDP/Lutron engineering Fall 2027 reqs; tracked KDP and Lutron rows still listed; Hermeus Partial reqs unchanged; RTX Workday 429 again.
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 52 → 54. `checked`: 51 → 56. `.xlsx` changed (119435 → 126232 bytes).
+
+### Staged
+- `staged-applications/alliance-laundry-systems-innovation-engineer-co-op-fall-term-2027.md`
+- `staged-applications/alliance-laundry-systems-manufacturing-process-engineering-co-op-may-dec-2027.md`
+- Drafts only. Nothing was submitted.
+
+### Not re-checked this run
+- Collins (RTX Workday) rows (429), Anduril, Re:Build, MetOx, Lincoln Electric, Foth, Cook, QTS, Medical Murray rows were not re-fetched.
+
+### Worth re-checking next time
+- **Rockwell Automation (Chelmsford, MA — Boston-area):** runs Jun–Dec co-ops every year; watch for a mechanical-engineering Jun–Dec 2027 req on its own careers site.
+- **Alliance Laundry iCIMS:** new Summer/Fall 2027 co-ops keep appearing (13126 posted Nov 12). Re-crawl with keyword "co-op".
+- Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
