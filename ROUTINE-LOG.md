@@ -337,3 +337,34 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Rockwell Automation (Chelmsford, MA — Boston-area):** runs Jun–Dec co-ops every year; watch for a mechanical-engineering Jun–Dec 2027 req on its own careers site.
 - **Alliance Laundry iCIMS:** new Summer/Fall 2027 co-ops keep appearing (13126 posted Nov 12). Re-crawl with keyword "co-op".
 - Carry-overs: GE Aerospace Lynn MA (January 2027), SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 10 — 2026-12-09 00:52 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned again. It was attached with push access and cloned at the start of the run.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" co-op engineering Massachusetts; "Summer/Fall 2027" manufacturing co-op; "Fall 2027" aerospace/robotics intern; Bose Fall 2027; "Fall 2027" co-op on Greenhouse/Lever/Ashby; "July–December 2027" co-op; "Fall 2027" co-op Workday; Fall 2027 hardware co-op Boston/Cambridge/Waltham/Burlington/Bedford/Woburn; Fall 2027 industrial/materials/controls/structural; GE Appliances Fall 2027 (2 queries).
+- **Direct checks:** Owens Corning req 1426910500 and OC site search ("Fall 2027", "2027", "co-op"); Alliance iCIMS 13037 and the Alliance co-op search; Dice GE Appliances ME (0e464b41) and MET (e9f92741) mirrors; GE Appliances Workday (haier.wd3) job page and search API (429); careers.geappliances.com (403); Parker Hannifin Workday (captcha, not worked around); SpaceX Greenhouse 8621740002.
+- **Re-confirmed live:** all 8 Hermeus reqs (Lever API), Anduril 5280611007, Re:Build 4759158005, MetOx 5471476008, Foth ×2, and Alliance 13126/13128.
+
+### Added to `rows` (1, Partial)
+- **GE Appliances — Mechanical Engineering Technology Co-op_Fall 2027**, Louisville, KY (Workday REQ-26595). Aug 16 – Dec 10, 2027. **Partial:** GE Appliances' Workday returned 429 / bot challenge, so it could not be confirmed open at the source. The live Dice mirror (updated 2026-12-09) states the Fall 2027 dates and links to the req. **Eligibility flag:** it requires a Mechanical Engineering *Technology* major, May 2028+ graduation, GPA ≥ 3.0, and no sponsorship. Not Boston-area (~826 mi).
+
+### Added to `checked` (3 entries)
+- Owens Corning Manufacturing Engineering Co-Op (Fall 2027), Toledo: **filled** on OC's own site; no other OC Fall 2027 engineering reqs.
+- Batch: Alliance 13037 (410), GE Appliances ME Fall 2027 (no longer available on Dice), Parker Hannifin (Workday captcha), SpaceX (Summer 2027), Bose Agentic AI Fall 2027 (off-discipline, snippet only).
+- Re-check log: all tracked Hermeus/Anduril/Re:Build/MetOx/Foth/Alliance reqs still live.
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 54 → 55. `checked`: 56 → 59. `.xlsx` changed (126232 → 130807 bytes).
+
+### Staged
+- None. The only new row is Partial (staging is only for fully verified postings).
+
+### Not re-checked this run
+- Collins (RTX Workday) rows, KDP, Lutron, Lincoln Electric, Boston Scientific, Cook, QTS and Medical Murray rows were not re-fetched.
+
+### Worth re-checking next time
+- **GE Appliances REQ-26595:** try haier.wd3.myworkdayjobs.com again. If it loads, upgrade to fully verified (or move to `checked` if closed). Also watch for a reposted GE Appliances *Mechanical Engineering* (not MET) Fall 2027 req.
+- Carry-overs: Rockwell Automation Chelmsford MA (Jun–Dec 2027 ME co-op), Alliance iCIMS, GE Aerospace Lynn MA (January 2027), SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
