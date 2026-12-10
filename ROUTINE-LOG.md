@@ -409,3 +409,43 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Qnity Workday (qnity.wd503):** if it becomes reachable, upgrade the Qnity row to fully verified.
 - **Collins Summer/Fall 2027 manufacturing co-ops:** re-try RTX Workday for Burnsville MN / Melbourne FL / Manchester IA reqs.
 - Carry-overs: GE Appliances REQ-26595, Rockwell Automation Chelmsford MA, Alliance iCIMS, GE Aerospace Lynn MA, SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 12 — 2026-12-10 18:55 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned. It was attached with push access and cloned at the start of the run.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" engineering co-op Massachusetts; "Fall 2027" manufacturing engineering intern; "Fall 2027" aero/robotics/controls co-op; "Fall 2027" co-op on iCIMS; "Summer/Fall 2027" mech/mfg/aero co-op; "Fall 2027" ME intern posted Dec 2026; Jun/Jul–Dec 2027 co-op in Boston/MA; "Fall 2027" co-op on Greenhouse/Lever/Ashby; Plexus, Marathon Petroleum and Jacobs follow-ups.
+- **GitHub lists:** hiderrick/Engineering-Internships-Summer-2027 and HeyIniHere/Automated-List-…-MechEng-Internships, filtered for Fall 2027 rows.
+- **New verification route:** **careers.rtx.com/global/en/job/<req>** (RTX's own Phenom careers site) is reachable even though RTX Workday is captcha-blocked. A live req returns HTTP 200 with an `applyUrl` to Workday. A removed req returns HTTP 410 with no job data. Used it to re-check all 21 tracked Collins rows.
+- **Blocked this run:** every Workday tenant tried (RTX, Plexus, Marathon) returned a captcha or 429. jobs.marathonpetroleum.com returned 403, and jobs.plexus.com redirects to an SSO login. GE Appliances and Qnity Workday were not retried.
+
+### Added to `rows` (2, both Partial)
+- **Marathon Petroleum — Intern/Co-op - Refining Mechanical Engineer (Fall 2027)**, Findlay OH + 14 refineries (req 00023684). $32.92–$41.67/hr. ME majors only, no sponsorship. Posted 2026-08-29, validThrough 2027-01-08. **Partial:** only the WayUp mirror could be read.
+- **Plexus Corp — Intern - Product Engineer (Fall 2027)**, Neenah WI. $23–$27/hr. Manufacturing/process engineering. Posted 2026-09-01. **Partial:** only the Interndock mirror could be read.
+
+### Moved from `rows` to `checked` (7 Collins reqs, now HTTP 410 on careers.rtx.com)
+- 01869258, 01871552, 01872240, 01873973, 01874003, 01879934, and **01887850, the Collins Mechanical Engineering Summer/Fall 2027 co-op**. Each was re-fetched twice.
+- The other 14 Collins rows still return HTTP 200 with an apply link. A dated re-check note was added to their "Link Verified" text.
+
+### Added to `checked` (4 entries)
+- The 7 removed Collins reqs (above).
+- 2 more Collins Summer/Fall 2027 leads (01890127 Systems, 01874945 Industrial Eng): both HTTP 410.
+- Plexus "Intern - Mechanical Engineer (Fall 2027)": snippet only, no readable posting.
+- Batch: Shield AI June co-op (Lever 404), Fulfil Fall Mech Test co-op (Greenhouse "Job not found"), L3Harris 41331 (already filled per run 1), Jacobs Portland rail (no primary posting).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 59 → 54. `checked`: 63 → 67. `.xlsx` changed (138952 → 138038 bytes).
+
+### Staged
+- None. Both new rows are Partial, and staging is only for fully verified postings.
+
+### Not re-checked this run
+- KDP, Lutron, Hermeus, Anduril, Re:Build, MetOx, Foth, Lincoln Electric, Cook, QTS, Medical Murray, Alliance, Schaeffler, Boston Scientific, GE Appliances and Qnity rows.
+
+### Worth re-checking next time
+- **Use careers.rtx.com/global/en/job/<req>** for any Collins/Raytheon/Pratt req, including to look for new Fall 2027 ME/manufacturing co-ops (e.g. Pratt & Whitney East Hartford CT, Raytheon Andover/Tewksbury MA).
+- **Plexus:** try to find the Fall 2027 Product Engineer and Mechanical Engineer reqs on Plexus's own site (Workday was 429 this run).
+- **Marathon Petroleum:** posting validThrough 2027-01-08. Try MPC's own site again before then.
+- Carry-overs: GE Appliances REQ-26595, Qnity Workday, Schaeffler Wooster OH, Rockwell Automation Chelmsford MA (Jun–Dec 2027 ME co-op), Alliance iCIMS, GE Aerospace Lynn MA, SharkNinja, Bose, Draper (Feb 2027), MIT Lincoln Lab, the 2 Hermeus Partial reqs.
