@@ -368,3 +368,44 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 ### Worth re-checking next time
 - **GE Appliances REQ-26595:** try haier.wd3.myworkdayjobs.com again. If it loads, upgrade to fully verified (or move to `checked` if closed). Also watch for a reposted GE Appliances *Mechanical Engineering* (not MET) Fall 2027 req.
 - Carry-overs: Rockwell Automation Chelmsford MA (Jun–Dec 2027 ME co-op), Alliance iCIMS, GE Aerospace Lynn MA (January 2027), SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, RTX Workday Collins rows, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
+
+---
+
+## Run 11 — 2026-12-10 08:05 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** the repo was not pre-cloned. It was cloned over HTTPS at the start of the run, and the worker process restarted once mid-setup.
+- **Web searches:** "Fall 2027" ME co-op; "Fall 2027" engineering co-op Massachusetts; "Summer/Fall 2027" manufacturing/aerospace/robotics co-op; "Fall 2027" aero/robotics/flight intern; "Fall 2027" co-op on Ashby/Lever/Greenhouse; "Fall 2027" co-op posted December 2026.
+- **Simplify off-season list** (SimplifyJobs/Summer2027-Internships README-Off-Season.md): filtered for US, non-software Fall 2027 rows. No new mechanical/aero roles with live links; GE Aerospace, GE Appliances, Avery Dennison and East Penn Fall 2027 rows there are all closed.
+- **ATS API body scan** for Fall 2027: about 100 Greenhouse boards and 33 Lever boards. The only hits were rows already tracked, and all are still live: Anduril 5280611007, Re:Build 4759158005, MetOx 5471476008, all 8 Hermeus reqs, and both Foth reqs.
+- **Direct checks:** Schaeffler SuccessFactors search (co-op, Fall 2027, intern 2027); Qnity careers (Phenom) search "co-op"; Boston Scientific search (co-op 2027, Waltham, Fall 2027); Dice GE Appliances ME mirror; GM JR-202619290 (403); GE Appliances and Qnity Workday (both captcha, not worked around); RTX Workday API (captcha); Collins aggregator copies (410/404/403).
+
+### Added to `rows` (4: 3 fully verified, 1 Partial)
+- **Schaeffler — Co-op Mechanical Engineering - Fall 2027**, Troy, MI (req 46164, posted 2026-12-05). Engine/Chassis R&D; GPA 2.5+.
+- **Schaeffler — Co-op Mechatronics Engineering - Fall 2027**, Troy, MI (req 46172, posted 2026-12-05). Mechatronics, HiL and controls.
+- **Schaeffler — Co-Op Student - Fort Mill Plant - Fall 2027**, Fort Mill, SC (req 46484, posted 2026-11-22). Manufacturing plant co-op; no sponsorship.
+- **Qnity Electronics — 2027 Fall Co-Op: Chemical, Mechanical and Electrical Engineering** (multi-site pool including **Marlborough, MA**). **Partial:** the careers page is live, but the Workday apply page was bot-blocked. Posted 2026-07-31. Sep–Dec; GPA 3.0+; no sponsorship.
+
+### Added to `checked` (4 entries)
+- Schaeffler EE Fall 2027 (off-discipline) and the Winter/Spring/Summer 2027 siblings.
+- Qnity Fall 2027 Supply Chain/Logistics/Procurement/IE co-op (mainly supply chain).
+- Collins Summer/Fall 2027 manufacturing co-op leads (Burnsville, Cedar Rapids, Melbourne, Manchester, Santa Fe Springs): aggregator-only and dead or blocked.
+- Misc: GE Appliances ME Fall 2027 (Dice 410), MassDOT highway (civil), GM (403, no Fall term), BSci Packaging (still requires a Packaging major).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 55 → 59. `checked`: 59 → 63. `.xlsx` changed (130807 → 138952 bytes).
+
+### Staged
+- `staged-applications/schaeffler-co-op-mechanical-engineering-fall-2027-troy-mi.md`
+- `staged-applications/schaeffler-co-op-mechatronics-engineering-fall-2027-troy-mi.md`
+- `staged-applications/schaeffler-co-op-student-fort-mill-plant-fall-2027.md`
+- Drafts only. Nothing was submitted.
+
+### Not re-checked this run
+- Collins (RTX Workday) rows, KDP, Lutron, Lincoln Electric, Cook, QTS, Medical Murray and Alliance rows were not re-fetched. GE Appliances REQ-26595 is still Partial (Workday captcha); Dice still lists it, updated "Today".
+
+### Worth re-checking next time
+- **Schaeffler:** watch the Wooster, OH engineering co-op series for a Fall 2027 req (only Spring/Summer 2027 so far). Other Schaeffler US plants may post Fall 2027 later.
+- **Qnity Workday (qnity.wd503):** if it becomes reachable, upgrade the Qnity row to fully verified.
+- **Collins Summer/Fall 2027 manufacturing co-ops:** re-try RTX Workday for Burnsville MN / Melbourne FL / Manchester IA reqs.
+- Carry-overs: GE Appliances REQ-26595, Rockwell Automation Chelmsford MA, Alliance iCIMS, GE Aerospace Lynn MA, SharkNinja, Lila Sciences, Bose, Parker Hannifin, TE Connectivity, X-ES, Hydrite, Caterpillar Reman, Draper (Feb 2027), MIT Lincoln Lab, Electric Boat, Insulet, Locus Robotics, and the 2 Hermeus Partial reqs.
