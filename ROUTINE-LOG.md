@@ -449,3 +449,38 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Plexus:** try to find the Fall 2027 Product Engineer and Mechanical Engineer reqs on Plexus's own site (Workday was 429 this run).
 - **Marathon Petroleum:** posting validThrough 2027-01-08. Try MPC's own site again before then.
 - Carry-overs: GE Appliances REQ-26595, Qnity Workday, Schaeffler Wooster OH, Rockwell Automation Chelmsford MA (Jun–Dec 2027 ME co-op), Alliance iCIMS, GE Aerospace Lynn MA, SharkNinja, Bose, Draper (Feb 2027), MIT Lincoln Lab, the 2 Hermeus Partial reqs.
+
+---
+
+## Run 13 — 2026-12-11 14:55 UTC (scheduled routine)
+
+### What was searched
+- **Setup:** repo was not pre-cloned; attached with push access and cloned at start of run.
+- **Web searches:** "Fall 2027" ME co-op Massachusetts; "Fall 2027" co-op on Greenhouse/Lever/Ashby; "Fall 2027" aero/propulsion/flight intern; "Fall 2027 Co-op" manufacturing/industrial; Pratt & Whitney / Raytheon Fall 2027; "July - December 2027" co-op; Fall 2027 ME intern posted Dec 2026; plus employer-specific follow-ups (Schneider, AbbVie, MKS, Emerson, Legrand).
+- **New source:** **interninsider.me/internships/roles/mechanical-engineering/term/fall-2027** — server-rendered, readable with curl, lists 34 Fall 2027 ME roles from 23 companies with full posting bodies and post/apply-by dates. It does NOT expose the original apply URL. Good discovery source; every hit still needs a primary-source check.
+- **AbbVie own-site scan:** careers.abbvie.com/en/job/x-jid-<N> redirects to the canonical slug for any job ID (HTTP 200 = live, 404 = expired). Scanned jid-29800 to jid-33600. Found 2027 Packaging Co-Op Jul–Dec (jid-30763, live) but no 2027 Mechanical Reliability req.
+- **Blocked this run:** Workday tenants for Schneider (schneiderelectric.wd3), MKS (mksinst.wd1) and Emerson (emerson.wd5) all returned HTTP 429. Legrand iCIMS search returned 404.
+
+### Added to `rows` (5, all Partial — aggregator-only, primary ATS blocked or req not found)
+- **Schneider Electric — Mechanical Engineering Co-op (Fall 2027), Foxborough MA.** $23–$27.50/hr. Posted ~2026-11-20. Aggregator apply-by **Dec 19**.
+- **MKS Inc. — Mechanical Engineer Undergraduate Co-op (Summer + Fall 2027, 6-month), Andover MA.** Sensor Design group. U.S. person required. Aggregator apply-by **Dec 13**.
+- **Emerson — Mechanical Engineer Co-op (Jul–Dec 2027), Mansfield MA.** $24–$28/hr, nuclear/Navy pressure-relief valves. Posted ~2026-11-03. Apply-by Jan 31.
+- **AbbVie — 2027 Mechanical Reliability Co-Op (Jul–Dec), Worcester MA.** Grad window May–Dec 2028. Posted ~2026-10-23. Apply-by Jan 20.
+- **Legrand North America — Mechanical Engineering Co-op (Fall 2027), West Hartford CT.** Aug–Dec 2027. Posted ~2026-12-03. Apply-by Dec 18.
+
+### Added to `checked` (1 batch entry)
+- Schneider Cedar Rapids MCB co-op (term span unclear, Workday 429), Persona AI intern (empty page, no ATS found), GE Appliances Louisville ME Fall 2027 (Dice still 410; already logged dead).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 54 → 59. `checked`: 67 → 68. `.xlsx` changed (138038 → 146769 bytes).
+
+### Staged
+- None. All 5 new rows are Partial; staging is only for fully verified postings.
+
+### Not re-checked this run
+- Existing rows (Hermeus, Anduril, KDP, Lutron, Collins, Re:Build, MetOx, Foth, Lincoln Electric, Cook, QTS, Medical Murray, Alliance, Schaeffler, Boston Scientific, GE Appliances, Qnity, Marathon, Plexus) were not re-fetched.
+
+### Worth re-checking next time
+- **Upgrade the 5 new Boston/New England Partials** if the Schneider, MKS or Emerson Workday tenants or Legrand iCIMS become reachable. For AbbVie, keep scanning careers.abbvie.com jid values above 33600 for "2027-mechanical-reliability".
+- **Intern Insider non-Boston Fall 2027 ME leads not yet checked:** Charter Manufacturing (Fostoria OH, Cleveland OH), Franklin Electric (Fort Wayne IN x2), Rehlko (Hattiesburg MS, Sheboygan WI), Southern States (Hampton GA x2), Veolia (Beaumont / West Orange TX), Domtar (Ashdown AR), SPIROL (Stow OH), Lubrizol (Wickliffe OH), Marathon Midstream x3 (Canonsburg PA, Findlay OH, Denver CO). Also try the Intern Insider Fall 2027 pages for other roles (e.g. /roles/aerospace-engineering, /roles/industrial-engineering).
+- Carry-overs from run 12: careers.rtx.com for Pratt & Whitney / Raytheon MA Fall 2027 co-ops; Plexus own site; Marathon own site before 2027-01-08; GE Appliances REQ-26595; Qnity Workday; Schaeffler Wooster; Rockwell Automation Chelmsford; GE Aerospace Lynn MA; Draper (Feb 2027); MIT Lincoln Lab; Insulet; Locus Robotics; Electric Boat.
