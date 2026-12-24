@@ -514,7 +514,7 @@ First logged run since 2026-12-11.
 - Boston Dynamics EE/QMS/Advanced Mfg; RTX misfits; J&J Materials Fall 2027 (404); Mercury off-discipline/wrong season; SGH; a batch of Intern Insider leads not verified at source.
 
 ### Re-checked, still live
-- 13 Collins rows (RTX Workday search); all 8 Hermeus, Anduril, Re:Build, Foth ME, 10 KDP, 3 Schaeffler, Lincoln Electric and Boston Scientific pages load with the job title. Several Hermeus titles dropped "Spring" (Propulsion is now "Fall 2027"; Manufacturing and Flight Operations are now "Summer/Fall 2027"); tracker titles were left unchanged.
+- 13 Collins rows (RTX Workday search); all 7 Hermeus, Anduril, Re:Build, Foth ME, 10 KDP, 3 Schaeffler, Lincoln Electric and Boston Scientific pages load with the job title. Several Hermeus titles dropped "Spring" (Propulsion is now "Fall 2027"; Manufacturing and Flight Operations are now "Summer/Fall 2027"); tracker titles were left unchanged.
 - **Passed deadlines:** the aggregator "apply by" dates for Schneider Foxborough (Dec 19), MKS Andover (Dec 13) and Legrand (Dec 18) are past. All three stay Partial with a "possibly closed" note. MKS's university board shows no co-op reqs.
 - **Not confirmed:** Lutron, Cook, QTS and Alliance (iCIMS unreachable); Medical Murray (page shell only); AbbVie, Plexus, Marathon and Qnity (only aggregator or shell pages loaded).
 
