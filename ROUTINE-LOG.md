@@ -484,3 +484,49 @@ KDP QA co-op (off-discipline); Collins software/secure-systems reqs plus the Mis
 - **Upgrade the 5 new Boston/New England Partials** if the Schneider, MKS or Emerson Workday tenants or Legrand iCIMS become reachable. For AbbVie, keep scanning careers.abbvie.com jid values above 33600 for "2027-mechanical-reliability".
 - **Intern Insider non-Boston Fall 2027 ME leads not yet checked:** Charter Manufacturing (Fostoria OH, Cleveland OH), Franklin Electric (Fort Wayne IN x2), Rehlko (Hattiesburg MS, Sheboygan WI), Southern States (Hampton GA x2), Veolia (Beaumont / West Orange TX), Domtar (Ashdown AR), SPIROL (Stow OH), Lubrizol (Wickliffe OH), Marathon Midstream x3 (Canonsburg PA, Findlay OH, Denver CO). Also try the Intern Insider Fall 2027 pages for other roles (e.g. /roles/aerospace-engineering, /roles/industrial-engineering).
 - Carry-overs from run 12: careers.rtx.com for Pratt & Whitney / Raytheon MA Fall 2027 co-ops; Plexus own site; Marathon own site before 2027-01-08; GE Appliances REQ-26595; Qnity Workday; Schaeffler Wooster; Rockwell Automation Chelmsford; GE Aerospace Lynn MA; Draper (Feb 2027); MIT Lincoln Lab; Insulet; Locus Robotics; Electric Boat.
+
+---
+
+## Run 14 — 2026-12-24 00:59 UTC (scheduled routine)
+
+First logged run since 2026-12-11.
+
+### What was searched
+- **Setup:** repo was not pre-cloned; attached with push access and cloned at start of run.
+- **Web searches:** Fall 2027 ME co-op Boston/MA; Fall 2027 aero/robotics/propulsion; "July–December 2027" co-op MA/NH/RI (3 variants); Fall 2027 on Greenhouse/Lever/Ashby/iCIMS/Workday; Fall 2027 industrial/materials/controls/quality; RTX; plus employer follow-ups (Boston Dynamics, Mercury, J&J, Emerson, Schneider, MKS, Saint-Gobain, Amazon Robotics, SGH, Lubrizol, Rehlko, Charter, SPIROL, Southern States, Brunswick).
+- **Intern Insider** Fall 2027 pages for ME, chemical, civil, industrial and electrical.
+- **Workday JSON search now readable** (it was 429/captcha in runs 10–13): `https://<tenant>.myworkdayjobs.com/wday/cxs/<tenant>/<site>/jobs`. Working: bostondynamics.wd1/Boston_Dynamics, haier.wd3/GE_Appliances, globalhr.wd5/REC_RTX_Ext_Gateway, draper.wd5/Draper_Careers, mksinst.wd1/MKSCareersUniversity, brunswick.wd1/search, insulet.wd5/insuletcareers, amat.wd1/External. Draper, Insulet and Applied Materials showed no Fall 2027 mechanical co-ops in the first 20 results.
+- **Other primary sources:** Emerson is on Oracle (hdjq.fa.us2.oraclecloud.com, site CX_1), not Workday. Mercury is on ADP (myjobs.adp.com/mercurysystemscareers; needs a browser). amazon.jobs has a readable search.json.
+- **Blocked:** careers.rtx.com (Cloudflare challenge, not worked around); every iCIMS page (proxy 502); Schneider, Bose, Plexus, Marathon, Saint-Gobain and Teradyne Workday (site names not found, 422); careers.se.com.
+
+### Added to `rows` (21: 20 fully verified, 1 Partial)
+- **Boston-area:** Boston Dynamics, Waltham x4 (Manipulation ME, Actuation ME, Supplier Development; Atlas Head is **Partial** because its title says ME but its body describes an EE role). Mercury Systems, Hudson NH x2 (ME; Operations/Supply Chain). Amazon Robotics, North Reading/Westborough x2 (Hardware; Industrial).
+- **Elsewhere:** Mercury Huntsville AL (ME) and Phoenix AZ (Mfg); GE Appliances Eng/Mfg Fall 2027 x3 (Louisville, LaFayette GA, Decatur AL); Collins IMAT Systems (Cedar Rapids, **posting ends 2026-12-31**); Southern States x2 (Hampton GA); Lubrizol Mechanical Test (Wickliffe OH, graduation 2029+); Brunswick/Mercury Marine x3 (Fond du Lac WI, May–Dec 2027); Emerson Project Engineering (Pittsburgh/Blue Bell/Detroit).
+- **Year caveat:** the Boston Dynamics and Emerson Mansfield postings say "July–December" without a year. 2027 is inferred from their posting dates.
+
+### Upgraded
+- **Emerson Mechanical Engineer Co-op, Mansfield MA:** Partial → fully verified (req 26012073 on Emerson's own site). Link replaced.
+
+### Moved from `rows` to `checked` (4)
+- MetOx 5471476008 (Greenhouse "Job not found"); Foth Mechanical Packaging co-op (Lever 404); GE Appliances MET REQ-26595 and Collins Manufacturing Electrical 01883114 (403 at source and absent from the employer's search). The three that had staged drafts now carry a "no longer listed" banner.
+
+### Added to `checked` (6 more entries)
+- Boston Dynamics EE/QMS/Advanced Mfg; RTX misfits; J&J Materials Fall 2027 (404); Mercury off-discipline/wrong season; SGH; a batch of Intern Insider leads not verified at source.
+
+### Re-checked, still live
+- 13 Collins rows (RTX Workday search); all 8 Hermeus, Anduril, Re:Build, Foth ME, 10 KDP, 3 Schaeffler, Lincoln Electric and Boston Scientific pages load with the job title. Several Hermeus titles dropped "Spring" (Propulsion is now "Fall 2027"; Manufacturing and Flight Operations are now "Summer/Fall 2027"); tracker titles were left unchanged.
+- **Passed deadlines:** the aggregator "apply by" dates for Schneider Foxborough (Dec 19), MKS Andover (Dec 13) and Legrand (Dec 18) are past. All three stay Partial with a "possibly closed" note. MKS's university board shows no co-op reqs.
+- **Not confirmed:** Lutron, Cook, QTS and Alliance (iCIMS unreachable); Medical Murray (page shell only); AbbVie, Plexus, Marathon and Qnity (only aggregator or shell pages loaded).
+
+### Spreadsheet regenerated
+`node build.mjs` printed `done`. `rows`: 59 → 76. `checked`: 68 → 78. `.xlsx` changed (146769 → 175331 bytes).
+
+### Staged
+- 21 new drafts in `staged-applications/`: the 20 fully verified new rows plus Emerson Mansfield. Application forms were not opened, so the checklists list usual items. Nothing was submitted.
+
+### Worth re-checking next time
+- **Boston Dynamics Workday:** new co-ops are appearing weekly. Check R3555 (QMS Intern) for a term and R3489 for a corrected body.
+- **Intern Insider leads to verify at source:** Charter, Rehlko, SPIROL, Franklin Electric, Veolia, Domtar, Plexus ME/Process, Marathon Midstream, Applied Medical Technology, Cretex Materials R&D, Haskell, Ingredion.
+- **Workday site names** for Schneider, Bose, Plexus, Marathon and Saint-Gobain (Northborough MA July–December ME co-op seen in one search snippet only).
+- Collins IMAT 01895078 after 2026-12-31; iCIMS rows once reachable; J&J Raynham/Danvers; Draper Fall co-ops (Feb 2027).
+- Carry-overs: Rockwell Automation Chelmsford, GE Aerospace Lynn, MIT Lincoln Lab, Electric Boat, Locus Robotics, SharkNinja, Qnity Workday.

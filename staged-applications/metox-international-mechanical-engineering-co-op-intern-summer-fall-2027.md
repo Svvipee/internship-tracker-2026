@@ -1,3 +1,5 @@
+> **NO LONGER LISTED as of 2026-12-24 (run 14). Do not apply from this draft; see the Checked sheet.**
+
 # MetOx International — Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)
 
 - **Posting URL:** https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5471476008

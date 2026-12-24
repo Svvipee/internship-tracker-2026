@@ -1,3 +1,5 @@
+> **NO LONGER LISTED as of 2026-12-24 (run 14). Do not apply from this draft; see the Checked sheet.**
+
 # Foth — Mechanical Packaging Systems Engineering Co-op (Summer/Fall 2027)
 **DRAFT / STAGED ONLY. Nothing has been submitted.** Staged 2026-12-06 (run 3).
 
